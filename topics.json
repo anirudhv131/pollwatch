@@ -1,0 +1,82 @@
+[
+ {
+  "id": "approval",
+  "name": "Trump job approval",
+  "order": 1.0,
+  "read": "Many pollsters, consistent picture: most readings sit in the mid-to-high 30s. Likely-voter and registered-voter polls read a little higher than polls of all adults.",
+  "needs": "More polls that publish approval by party and by interest in politics.",
+  "would_change": "It would let Poll Watch correct each poll for who answered, which mostly shifts the level, not the trend."
+ },
+ {
+  "id": "direction",
+  "name": "Direction of the country",
+  "order": 2.0,
+  "read": "Wrong track leads in every poll. The spread is mostly wording and population: some offer 'not sure', some poll likely voters.",
+  "needs": "Polls that repeat the same wording over time.",
+  "would_change": "It would turn this from a range into a trend you can read."
+ },
+ {
+  "id": "economy",
+  "name": "Trump on the economy",
+  "order": 3.0,
+  "read": "Few pollsters asked in this window, and they asked differently.",
+  "needs": "More polls, and disapproval figures where only approval was reported.",
+  "would_change": "With three or more pollsters, the average would stop depending on any one of them."
+ },
+ {
+  "id": "cost",
+  "name": "Trump on cost of living",
+  "order": 4.0,
+  "read": "Only one pollster measured this recently, so treat it as one view, not a consensus.",
+  "needs": "Other pollsters asking the same question.",
+  "would_change": "It would show whether this pollster runs high or low."
+ },
+ {
+  "id": "immigration",
+  "name": "Trump on immigration",
+  "order": 4.5,
+  "read": "His strongest issue in these polls, though disapproval still leads in every one.",
+  "needs": "More pollsters beyond Ipsos and Echelon asking it the same way.",
+  "would_change": "It would show whether the gap to his overall approval holds across pollsters."
+ },
+ {
+  "id": "foreign",
+  "name": "Trump on foreign policy",
+  "order": 4.7,
+  "read": "Only two pollsters asked recently, so treat this as a rough reading.",
+  "needs": "Polls that separate Iran from foreign policy in general.",
+  "would_change": "It would show how much of foreign-policy disapproval is about Iran."
+ },
+ {
+  "id": "iran",
+  "name": "Iran war: approval of U.S. military action",
+  "order": 5.0,
+  "read": "The two polls word the question differently ('military action' vs. 'strikes'), which likely explains much of the gap.",
+  "needs": "One identically worded question asked by several pollsters, and the Reagan survey's mode and margin of error.",
+  "would_change": "It would separate real disagreement from wording effects."
+ },
+ {
+  "id": "gop2028",
+  "name": "2028 Republican primary",
+  "order": 6.0,
+  "read": "Pollsters disagree on the leader: most have Vance ahead, but AtlasIntel and Emerson have Rubio well ahead. Who counts as a primary voter matters.",
+  "needs": "Subsample sizes and the definition of a likely primary voter for each poll.",
+  "would_change": "It would show whether the lead flips because of sampling or because of real movement."
+ },
+ {
+  "id": "dem2028",
+  "name": "2028 Democratic primary",
+  "order": 7.0,
+  "read": "No clear leader. Harris leads most polls, but Ossoff, Ocasio-Cortez and Buttigieg lead in some; many voters are undecided.",
+  "needs": "Consistent candidate lists and undecided shares; several polls don't report undecided.",
+  "would_change": "It would show whether the order holds beyond one pollster."
+ },
+ {
+  "id": "generic2028",
+  "name": "2028 generic presidential ballot",
+  "order": 8.0,
+  "read": "Several pollsters now agree Democrats lead by roughly 10 points, very early.",
+  "needs": "More pollsters asking the same question.",
+  "would_change": "It would give a real average instead of a single reading."
+ }
+]

@@ -1,0 +1,3242 @@
+[
+ {
+  "key": "ri-2026-12-02|approval|Trump job approval|Approve|All",
+  "poll_id": "ri-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 32
+ },
+ {
+  "key": "ri-2026-12-02|approval|Trump job approval|Disapprove|All",
+  "poll_id": "ri-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 66
+ },
+ {
+  "key": "ri-2026-12-02|approval|Trump job approval|Approve|Democrats",
+  "poll_id": "ri-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "Democrats",
+  "pct": 5
+ },
+ {
+  "key": "ri-2026-12-02|approval|Trump job approval|Disapprove|Democrats",
+  "poll_id": "ri-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "Democrats",
+  "pct": 95
+ },
+ {
+  "key": "ri-2026-12-02|approval|Trump job approval|Approve|Independents",
+  "poll_id": "ri-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "Independents",
+  "pct": 22
+ },
+ {
+  "key": "ri-2026-12-02|approval|Trump job approval|Disapprove|Independents",
+  "poll_id": "ri-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "Independents",
+  "pct": 73
+ },
+ {
+  "key": "ri-2026-12-02|approval|Trump job approval|Approve|Republicans",
+  "poll_id": "ri-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "Republicans",
+  "pct": 78
+ },
+ {
+  "key": "ri-2026-12-02|approval|Trump job approval|Disapprove|Republicans",
+  "poll_id": "ri-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "Republicans",
+  "pct": 22
+ },
+ {
+  "key": "ri-2026-12-02|economy|Trump on the economy|Approve|All",
+  "poll_id": "ri-2026-12-02",
+  "topic": "economy",
+  "question": "Trump on the economy",
+  "option": "Approve",
+  "group": "All",
+  "pct": 27
+ },
+ {
+  "key": "ri-2026-12-02|economy|Trump on the economy|Disapprove|All",
+  "poll_id": "ri-2026-12-02",
+  "topic": "economy",
+  "question": "Trump on the economy",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 65
+ },
+ {
+  "key": "ri-2026-12-02|cost|Trump on cost of living|Approve|All",
+  "poll_id": "ri-2026-12-02",
+  "topic": "cost",
+  "question": "Trump on cost of living",
+  "option": "Approve",
+  "group": "All",
+  "pct": 22
+ },
+ {
+  "key": "ri-2026-12-02|cost|Trump on cost of living|Disapprove|All",
+  "poll_id": "ri-2026-12-02",
+  "topic": "cost",
+  "question": "Trump on cost of living",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 71
+ },
+ {
+  "key": "wp-2026-12-04|approval|Trump job approval|Approve|All",
+  "poll_id": "wp-2026-12-04",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 33
+ },
+ {
+  "key": "wp-2026-12-04|approval|Trump job approval|Disapprove|All",
+  "poll_id": "wp-2026-12-04",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 66
+ },
+ {
+  "key": "wp-2026-12-04|direction|Direction of the country|Right direction|All",
+  "poll_id": "wp-2026-12-04",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 26
+ },
+ {
+  "key": "wp-2026-12-04|direction|Direction of the country|Wrong track|All",
+  "poll_id": "wp-2026-12-04",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 73
+ },
+ {
+  "key": "wp-2026-12-04|other|Congress: approve $67B military request, or restrict weapons that could escalate the Iran war?|Approve request|All",
+  "poll_id": "wp-2026-12-04",
+  "topic": "other",
+  "question": "Congress: approve $67B military request, or restrict weapons that could escalate the Iran war?",
+  "option": "Approve request",
+  "group": "All",
+  "pct": 26
+ },
+ {
+  "key": "wp-2026-12-04|other|Congress: approve $67B military request, or restrict weapons that could escalate the Iran war?|Restrict funding|All",
+  "poll_id": "wp-2026-12-04",
+  "topic": "other",
+  "question": "Congress: approve $67B military request, or restrict weapons that could escalate the Iran war?",
+  "option": "Restrict funding",
+  "group": "All",
+  "pct": 43
+ },
+ {
+  "key": "wp-2026-12-04|other|Congress: approve $67B military request, or restrict weapons that could escalate the Iran war?|Not sure|All",
+  "poll_id": "wp-2026-12-04",
+  "topic": "other",
+  "question": "Congress: approve $67B military request, or restrict weapons that could escalate the Iran war?",
+  "option": "Not sure",
+  "group": "All",
+  "pct": 31
+ },
+ {
+  "key": "em-2026-12-06|approval|Trump job approval|Approve|All",
+  "poll_id": "em-2026-12-06",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 35
+ },
+ {
+  "key": "em-2026-12-06|approval|Trump job approval|Disapprove|All",
+  "poll_id": "em-2026-12-06",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "em-2026-12-06|direction|Direction of the country|Right direction|All",
+  "poll_id": "em-2026-12-06",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "em-2026-12-06|direction|Direction of the country|Wrong track|All",
+  "poll_id": "em-2026-12-06",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 62
+ },
+ {
+  "key": "em-2026-12-06|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "em-2026-12-06",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 49
+ },
+ {
+  "key": "em-2026-12-06|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "em-2026-12-06",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 37
+ },
+ {
+  "key": "em-2026-12-06|generic2028|2028 generic presidential ballot|Undecided|All",
+  "poll_id": "em-2026-12-06",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 14
+ },
+ {
+  "key": "em-2026-12-06|other|Family finances vs. a year ago|Better|All",
+  "poll_id": "em-2026-12-06",
+  "topic": "other",
+  "question": "Family finances vs. a year ago",
+  "option": "Better",
+  "group": "All",
+  "pct": 24
+ },
+ {
+  "key": "em-2026-12-06|other|Family finances vs. a year ago|Worse|All",
+  "poll_id": "em-2026-12-06",
+  "topic": "other",
+  "question": "Family finances vs. a year ago",
+  "option": "Worse",
+  "group": "All",
+  "pct": 43
+ },
+ {
+  "key": "yg-2026-12-04|approval|Trump job approval|Approve|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 35
+ },
+ {
+  "key": "yg-2026-12-04|direction|Direction of the country|Right direction|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 23
+ },
+ {
+  "key": "yg-2026-12-04|other|Economy getting better|Getting better|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Economy getting better",
+  "option": "Getting better",
+  "group": "All",
+  "pct": 15
+ },
+ {
+  "key": "yg-2026-12-04|other|Ban on owning assault weapons|Support|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Ban on owning assault weapons",
+  "option": "Support",
+  "group": "All",
+  "pct": 53
+ },
+ {
+  "key": "yg-2026-12-04|other|Ban on owning assault weapons|Oppose|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Ban on owning assault weapons",
+  "option": "Oppose",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "yg-2026-12-04|other|Ban on owning assault weapons|Support|Democrats",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Ban on owning assault weapons",
+  "option": "Support",
+  "group": "Democrats",
+  "pct": 80
+ },
+ {
+  "key": "yg-2026-12-04|other|Ban on owning assault weapons|Support|Independents",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Ban on owning assault weapons",
+  "option": "Support",
+  "group": "Independents",
+  "pct": 50
+ },
+ {
+  "key": "yg-2026-12-04|other|Ban on owning assault weapons|Support|Republicans",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Ban on owning assault weapons",
+  "option": "Support",
+  "group": "Republicans",
+  "pct": 29
+ },
+ {
+  "key": "yg-2026-12-04|other|Government regulation of AI|More regulation|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Government regulation of AI",
+  "option": "More regulation",
+  "group": "All",
+  "pct": 62
+ },
+ {
+  "key": "yg-2026-12-04|other|Government regulation of AI|Same|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Government regulation of AI",
+  "option": "Same",
+  "group": "All",
+  "pct": 17
+ },
+ {
+  "key": "yg-2026-12-04|other|Government regulation of AI|Less|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Government regulation of AI",
+  "option": "Less",
+  "group": "All",
+  "pct": 8
+ },
+ {
+  "key": "yg-2026-12-04|other|Who would be blamed for a shutdown|Trump and congressional Republicans|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Who would be blamed for a shutdown",
+  "option": "Trump and congressional Republicans",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "yg-2026-12-04|other|Who would be blamed for a shutdown|Congressional Democrats|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Who would be blamed for a shutdown",
+  "option": "Congressional Democrats",
+  "group": "All",
+  "pct": 23
+ },
+ {
+  "key": "yg-2026-12-04|other|Who would be blamed for a shutdown|Both equally|All",
+  "poll_id": "yg-2026-12-04",
+  "topic": "other",
+  "question": "Who would be blamed for a shutdown",
+  "option": "Both equally",
+  "group": "All",
+  "pct": 30
+ },
+ {
+  "key": "hh-2026-11-20|approval|Trump job approval|Approve|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 41
+ },
+ {
+  "key": "hh-2026-11-20|approval|Trump job approval|Disapprove|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 56
+ },
+ {
+  "key": "hh-2026-11-20|economy|Trump on the economy|Approve|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "economy",
+  "question": "Trump on the economy",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "hh-2026-11-20|other|JD Vance favorability|Favorable|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "other",
+  "question": "JD Vance favorability",
+  "option": "Favorable",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "hh-2026-11-20|other|JD Vance favorability|Unfavorable|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "other",
+  "question": "JD Vance favorability",
+  "option": "Unfavorable",
+  "group": "All",
+  "pct": 47
+ },
+ {
+  "key": "hh-2026-11-20|other|Marco Rubio favorability|Favorable|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "other",
+  "question": "Marco Rubio favorability",
+  "option": "Favorable",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "hh-2026-11-20|other|Marco Rubio favorability|Unfavorable|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "other",
+  "question": "Marco Rubio favorability",
+  "option": "Unfavorable",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "umd-2026-11|other|End the Iran war now, regardless of terms|Agree|All",
+  "poll_id": "umd-2026-11",
+  "topic": "other",
+  "question": "End the Iran war now, regardless of terms",
+  "option": "Agree",
+  "group": "All",
+  "pct": 55
+ },
+ {
+  "key": "umd-2026-11|other|End the Iran war now, regardless of terms|Agree|Democrats",
+  "poll_id": "umd-2026-11",
+  "topic": "other",
+  "question": "End the Iran war now, regardless of terms",
+  "option": "Agree",
+  "group": "Democrats",
+  "pct": 80
+ },
+ {
+  "key": "umd-2026-11|other|End the Iran war now, regardless of terms|Agree|Independents",
+  "poll_id": "umd-2026-11",
+  "topic": "other",
+  "question": "End the Iran war now, regardless of terms",
+  "option": "Agree",
+  "group": "Independents",
+  "pct": 59
+ },
+ {
+  "key": "umd-2026-11|other|End the Iran war now, regardless of terms|Agree|Republicans",
+  "poll_id": "umd-2026-11",
+  "topic": "other",
+  "question": "End the Iran war now, regardless of terms",
+  "option": "Agree",
+  "group": "Republicans",
+  "pct": 25
+ },
+ {
+  "key": "em-2026-11-14|approval|Trump job approval|Approve|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 37
+ },
+ {
+  "key": "em-2026-11-14|approval|Trump job approval|Disapprove|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 54
+ },
+ {
+  "key": "em-2026-11-14|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 44
+ },
+ {
+  "key": "em-2026-11-14|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 24
+ },
+ {
+  "key": "em-2026-11-14|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 9
+ },
+ {
+  "key": "em-2026-11-14|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 6
+ },
+ {
+  "key": "em-2026-11-14|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 17
+ },
+ {
+  "key": "em-2026-11-14|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 16
+ },
+ {
+  "key": "em-2026-11-14|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 15
+ },
+ {
+  "key": "em-2026-11-14|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 14
+ },
+ {
+  "key": "em-2026-11-14|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 11
+ },
+ {
+  "key": "em-2026-11-14|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 7
+ },
+ {
+  "key": "em-2026-11-14|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 4
+ },
+ {
+  "key": "em-2026-11-14|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 3
+ },
+ {
+  "key": "em-2026-11-14|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3
+ },
+ {
+  "key": "em-2026-11-14|other|Republican Party favorability|Favorable|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "other",
+  "question": "Republican Party favorability",
+  "option": "Favorable",
+  "group": "All",
+  "pct": 35
+ },
+ {
+  "key": "em-2026-11-14|other|Republican Party favorability|Unfavorable|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "other",
+  "question": "Republican Party favorability",
+  "option": "Unfavorable",
+  "group": "All",
+  "pct": 56
+ },
+ {
+  "key": "em-2026-11-14|other|Democratic Party favorability|Favorable|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "other",
+  "question": "Democratic Party favorability",
+  "option": "Favorable",
+  "group": "All",
+  "pct": 44
+ },
+ {
+  "key": "em-2026-11-14|other|Democratic Party favorability|Unfavorable|All",
+  "poll_id": "em-2026-11-14",
+  "topic": "other",
+  "question": "Democratic Party favorability",
+  "option": "Unfavorable",
+  "group": "All",
+  "pct": 47
+ },
+ {
+  "key": "ri-2026-11-13|approval|Trump job approval|Approve|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 32
+ },
+ {
+  "key": "ri-2026-11-13|economy|Trump on the economy|Approve|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "economy",
+  "question": "Trump on the economy",
+  "option": "Approve",
+  "group": "All",
+  "pct": 25
+ },
+ {
+  "key": "ri-2026-11-13|economy|Trump on the economy|Disapprove|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "economy",
+  "question": "Trump on the economy",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 65
+ },
+ {
+  "key": "ri-2026-11-13|cost|Trump on cost of living|Approve|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "cost",
+  "question": "Trump on cost of living",
+  "option": "Approve",
+  "group": "All",
+  "pct": 19
+ },
+ {
+  "key": "ri-2026-11-13|cost|Trump on cost of living|Disapprove|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "cost",
+  "question": "Trump on cost of living",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 72
+ },
+ {
+  "key": "ri-2026-11-13|iran|U.S. military action against Iran|Approve|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "iran",
+  "question": "U.S. military action against Iran",
+  "option": "Approve",
+  "group": "All",
+  "pct": 31
+ },
+ {
+  "key": "ri-2026-11-13|iran|U.S. military action against Iran|Disapprove|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "iran",
+  "question": "U.S. military action against Iran",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 64
+ },
+ {
+  "key": "yg-2026-11-09|approval|Trump job approval|Approve|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 32
+ },
+ {
+  "key": "yg-2026-11-09|approval|Trump job approval|Disapprove|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 63
+ },
+ {
+  "key": "yg-2026-11-09|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "yg-2026-11-09|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 33
+ },
+ {
+  "key": "ri-2026-11-06|approval|Trump job approval|Approve|All",
+  "poll_id": "ri-2026-11-06",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 32
+ },
+ {
+  "key": "rg-2026-11-04|iran|U.S. military action against Iran|Approve|All",
+  "poll_id": "rg-2026-11-04",
+  "topic": "iran",
+  "question": "U.S. military action against Iran",
+  "option": "Approve",
+  "group": "All",
+  "pct": 45
+ },
+ {
+  "key": "rg-2026-11-04|iran|U.S. military action against Iran|Disapprove|All",
+  "poll_id": "rg-2026-11-04",
+  "topic": "iran",
+  "question": "U.S. military action against Iran",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 50
+ },
+ {
+  "key": "rg-2026-11-04|other|Expand air and naval operations against Iran, no ground troops|Support|All",
+  "poll_id": "rg-2026-11-04",
+  "topic": "other",
+  "question": "Expand air and naval operations against Iran, no ground troops",
+  "option": "Support",
+  "group": "All",
+  "pct": 55
+ },
+ {
+  "key": "rg-2026-11-04|other|Expand air and naval operations against Iran, no ground troops|Oppose|All",
+  "poll_id": "rg-2026-11-04",
+  "topic": "other",
+  "question": "Expand air and naval operations against Iran, no ground troops",
+  "option": "Oppose",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "rg-2026-11-04|other|U.S. sending weapons to Israel|Support|All",
+  "poll_id": "rg-2026-11-04",
+  "topic": "other",
+  "question": "U.S. sending weapons to Israel",
+  "option": "Support",
+  "group": "All",
+  "pct": 44
+ },
+ {
+  "key": "rg-2026-11-04|other|U.S. sending weapons to Israel|Oppose|All",
+  "poll_id": "rg-2026-11-04",
+  "topic": "other",
+  "question": "U.S. sending weapons to Israel",
+  "option": "Oppose",
+  "group": "All",
+  "pct": 50
+ },
+ {
+  "key": "yg-2026-11-04|approval|Trump job approval|Approve|All",
+  "poll_id": "yg-2026-11-04",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "yg-2026-11-04|approval|Trump job approval|Disapprove|All",
+  "poll_id": "yg-2026-11-04",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 62
+ },
+ {
+  "key": "yg-2026-10-23|approval|Trump job approval|Approve|All",
+  "poll_id": "yg-2026-10-23",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "yg-2026-10-23|approval|Trump job approval|Disapprove|All",
+  "poll_id": "yg-2026-10-23",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 58
+ },
+ {
+  "key": "ri-2026-10-22|approval|Trump job approval|Approve|All",
+  "poll_id": "ri-2026-10-22",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 32
+ },
+ {
+  "key": "qu-2026-09-24|approval|Trump job approval|Approve|All",
+  "poll_id": "qu-2026-09-24",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 34
+ },
+ {
+  "key": "qu-2026-09-24|approval|Trump job approval|Disapprove|All",
+  "poll_id": "qu-2026-09-24",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "yg-2026-09-25|approval|Trump job approval|Approve|All",
+  "poll_id": "yg-2026-09-25",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "yg-2026-09-25|approval|Trump job approval|Disapprove|All",
+  "poll_id": "yg-2026-09-25",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 62
+ },
+ {
+  "key": "ri-2026-09-17|approval|Trump job approval|Approve|All",
+  "poll_id": "ri-2026-09-17",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 32
+ },
+ {
+  "key": "ri-2026-09-17|approval|Trump job approval|Disapprove|All",
+  "poll_id": "ri-2026-09-17",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 66
+ },
+ {
+  "key": "ri-2026-09-17|approval|Trump job approval|Approve|Democrats",
+  "poll_id": "ri-2026-09-17",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "Democrats",
+  "pct": 4
+ },
+ {
+  "key": "ri-2026-09-17|approval|Trump job approval|Disapprove|Democrats",
+  "poll_id": "ri-2026-09-17",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "Democrats",
+  "pct": 96
+ },
+ {
+  "key": "ri-2026-09-17|approval|Trump job approval|Approve|Independents",
+  "poll_id": "ri-2026-09-17",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "Independents",
+  "pct": 24
+ },
+ {
+  "key": "ri-2026-09-17|approval|Trump job approval|Disapprove|Independents",
+  "poll_id": "ri-2026-09-17",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "Independents",
+  "pct": 72
+ },
+ {
+  "key": "ri-2026-09-17|approval|Trump job approval|Approve|Republicans",
+  "poll_id": "ri-2026-09-17",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "Republicans",
+  "pct": 73
+ },
+ {
+  "key": "ri-2026-09-17|approval|Trump job approval|Disapprove|Republicans",
+  "poll_id": "ri-2026-09-17",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "Republicans",
+  "pct": 27
+ },
+ {
+  "key": "wsj-2026-09-16|approval|Trump job approval|Approve|All",
+  "poll_id": "wsj-2026-09-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 37
+ },
+ {
+  "key": "wsj-2026-09-16|approval|Trump job approval|Disapprove|All",
+  "poll_id": "wsj-2026-09-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "ma-2026-09-14|approval|Trump job approval|Approve|All",
+  "poll_id": "ma-2026-09-14",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "ma-2026-09-14|approval|Trump job approval|Disapprove|All",
+  "poll_id": "ma-2026-09-14",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "qu-2026-09-03|approval|Trump job approval|Approve|All",
+  "poll_id": "qu-2026-09-03",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 33
+ },
+ {
+  "key": "qu-2026-09-03|approval|Trump job approval|Disapprove|All",
+  "poll_id": "qu-2026-09-03",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "economist-yougov-2026-12-11|approval|Trump job approval|Approve|All",
+  "poll_id": "economist-yougov-2026-12-11",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "economist-yougov-2026-12-11|approval|Trump job approval|Disapprove|All",
+  "poll_id": "economist-yougov-2026-12-11",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "morning-consult-2026-12-11|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-12-11",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 41
+ },
+ {
+  "key": "morning-consult-2026-12-11|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-12-11",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "echelon-insights-2026-12-10|approval|Trump job approval|Approve|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "echelon-insights-2026-12-10|approval|Trump job approval|Disapprove|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "reuters-ipsos-2026-12-10|approval|Trump job approval|Approve|All",
+  "poll_id": "reuters-ipsos-2026-12-10",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 35
+ },
+ {
+  "key": "reuters-ipsos-2026-12-10|approval|Trump job approval|Disapprove|All",
+  "poll_id": "reuters-ipsos-2026-12-10",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 64
+ },
+ {
+  "key": "rasmussen-reports-2026-12-08|approval|Trump job approval|Approve|All",
+  "poll_id": "rasmussen-reports-2026-12-08",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 44
+ },
+ {
+  "key": "rasmussen-reports-2026-12-08|approval|Trump job approval|Disapprove|All",
+  "poll_id": "rasmussen-reports-2026-12-08",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 54
+ },
+ {
+  "key": "cnbc-2026-12-04|approval|Trump job approval|Approve|All",
+  "poll_id": "cnbc-2026-12-04",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "cnbc-2026-12-04|approval|Trump job approval|Disapprove|All",
+  "poll_id": "cnbc-2026-12-04",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "morning-consult-2026-12-04|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-12-04",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 41
+ },
+ {
+  "key": "morning-consult-2026-12-04|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-12-04",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "rmg-research-2026-11-30|approval|Trump job approval|Approve|All",
+  "poll_id": "rmg-research-2026-11-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 42
+ },
+ {
+  "key": "rmg-research-2026-11-30|approval|Trump job approval|Disapprove|All",
+  "poll_id": "rmg-research-2026-11-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 55
+ },
+ {
+  "key": "thp-mm-2026-11-30|approval|Trump job approval|Approve|All",
+  "poll_id": "thp-mm-2026-11-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "thp-mm-2026-11-30|approval|Trump job approval|Disapprove|All",
+  "poll_id": "thp-mm-2026-11-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "economist-yougov-2026-11-27|approval|Trump job approval|Approve|All",
+  "poll_id": "economist-yougov-2026-11-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "economist-yougov-2026-11-27|approval|Trump job approval|Disapprove|All",
+  "poll_id": "economist-yougov-2026-11-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "morning-consult-2026-11-27|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-11-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 41
+ },
+ {
+  "key": "morning-consult-2026-11-27|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-11-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "nbc-news-decision-desk-2026-11-16|approval|Trump job approval|Approve|All",
+  "poll_id": "nbc-news-decision-desk-2026-11-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "nbc-news-decision-desk-2026-11-16|approval|Trump job approval|Disapprove|All",
+  "poll_id": "nbc-news-decision-desk-2026-11-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 64
+ },
+ {
+  "key": "i-i-tipp-2026-11-23|approval|Trump job approval|Approve|All",
+  "poll_id": "i-i-tipp-2026-11-23",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 37
+ },
+ {
+  "key": "i-i-tipp-2026-11-23|approval|Trump job approval|Disapprove|All",
+  "poll_id": "i-i-tipp-2026-11-23",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 55
+ },
+ {
+  "key": "ap-norc-2026-11-20|approval|Trump job approval|Approve|All",
+  "poll_id": "ap-norc-2026-11-20",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 30
+ },
+ {
+  "key": "ap-norc-2026-11-20|approval|Trump job approval|Disapprove|All",
+  "poll_id": "ap-norc-2026-11-20",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 69
+ },
+ {
+  "key": "economist-yougov-2026-11-20|approval|Trump job approval|Approve|All",
+  "poll_id": "economist-yougov-2026-11-20",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 35
+ },
+ {
+  "key": "economist-yougov-2026-11-20|approval|Trump job approval|Disapprove|All",
+  "poll_id": "economist-yougov-2026-11-20",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 63
+ },
+ {
+  "key": "morning-consult-2026-11-20|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-11-20",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "morning-consult-2026-11-20|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-11-20",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "economist-yougov-2026-11-13|approval|Trump job approval|Approve|All",
+  "poll_id": "economist-yougov-2026-11-13",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 37
+ },
+ {
+  "key": "economist-yougov-2026-11-13|approval|Trump job approval|Disapprove|All",
+  "poll_id": "economist-yougov-2026-11-13",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 62
+ },
+ {
+  "key": "echelon-insights-2026-11-12|approval|Trump job approval|Approve|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "echelon-insights-2026-11-12|approval|Trump job approval|Disapprove|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 63
+ },
+ {
+  "key": "morning-consult-2026-11-13|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-11-13",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "morning-consult-2026-11-13|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-11-13",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 58
+ },
+ {
+  "key": "rmg-research-2026-11-09|approval|Trump job approval|Approve|All",
+  "poll_id": "rmg-research-2026-11-09",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "rmg-research-2026-11-09|approval|Trump job approval|Disapprove|All",
+  "poll_id": "rmg-research-2026-11-09",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 58
+ },
+ {
+  "key": "morning-consult-2026-11-06|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-11-06",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "morning-consult-2026-11-06|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-11-06",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "financial-times-2026-10-30|approval|Trump job approval|Approve|All",
+  "poll_id": "financial-times-2026-10-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 35
+ },
+ {
+  "key": "financial-times-2026-10-30|approval|Trump job approval|Disapprove|All",
+  "poll_id": "financial-times-2026-10-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "morning-consult-2026-10-30|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-10-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 41
+ },
+ {
+  "key": "morning-consult-2026-10-30|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-10-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "reuters-ipsos-2026-10-29|approval|Trump job approval|Approve|All",
+  "poll_id": "reuters-ipsos-2026-10-29",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "reuters-ipsos-2026-10-29|approval|Trump job approval|Disapprove|All",
+  "poll_id": "reuters-ipsos-2026-10-29",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 63
+ },
+ {
+  "key": "atlasintel-2026-10-28|approval|Trump job approval|Approve|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "atlasintel-2026-10-28|approval|Trump job approval|Disapprove|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "nbc-news-2026-10-28|approval|Trump job approval|Approve|All",
+  "poll_id": "nbc-news-2026-10-28",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "nbc-news-2026-10-28|approval|Trump job approval|Disapprove|All",
+  "poll_id": "nbc-news-2026-10-28",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "big-data-poll-2026-10-27|approval|Trump job approval|Approve|All",
+  "poll_id": "big-data-poll-2026-10-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "big-data-poll-2026-10-27|approval|Trump job approval|Disapprove|All",
+  "poll_id": "big-data-poll-2026-10-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "i-i-tipp-2026-10-27|approval|Trump job approval|Approve|All",
+  "poll_id": "i-i-tipp-2026-10-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 41
+ },
+ {
+  "key": "i-i-tipp-2026-10-27|approval|Trump job approval|Disapprove|All",
+  "poll_id": "i-i-tipp-2026-10-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 51
+ },
+ {
+  "key": "economist-yougov-2026-10-27|approval|Trump job approval|Approve|All",
+  "poll_id": "economist-yougov-2026-10-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "economist-yougov-2026-10-27|approval|Trump job approval|Disapprove|All",
+  "poll_id": "economist-yougov-2026-10-27",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "thp-mm-2026-10-28|approval|Trump job approval|Approve|All",
+  "poll_id": "thp-mm-2026-10-28",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "thp-mm-2026-10-28|approval|Trump job approval|Disapprove|All",
+  "poll_id": "thp-mm-2026-10-28",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "emerson-college-2026-10-24|approval|Trump job approval|Approve|All",
+  "poll_id": "emerson-college-2026-10-24",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 37
+ },
+ {
+  "key": "emerson-college-2026-10-24|approval|Trump job approval|Disapprove|All",
+  "poll_id": "emerson-college-2026-10-24",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|approval|Trump job approval|Approve|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|approval|Trump job approval|Disapprove|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "npr-pbs-news-marist-2026-10-22|approval|Trump job approval|Approve|All",
+  "poll_id": "npr-pbs-news-marist-2026-10-22",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "npr-pbs-news-marist-2026-10-22|approval|Trump job approval|Disapprove|All",
+  "poll_id": "npr-pbs-news-marist-2026-10-22",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "morning-consult-2026-10-23|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-10-23",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "morning-consult-2026-10-23|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-10-23",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "cbs-news-2026-10-21|approval|Trump job approval|Approve|All",
+  "poll_id": "cbs-news-2026-10-21",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "cbs-news-2026-10-21|approval|Trump job approval|Disapprove|All",
+  "poll_id": "cbs-news-2026-10-21",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "rmg-research-2026-10-19|approval|Trump job approval|Approve|All",
+  "poll_id": "rmg-research-2026-10-19",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 43
+ },
+ {
+  "key": "rmg-research-2026-10-19|approval|Trump job approval|Disapprove|All",
+  "poll_id": "rmg-research-2026-10-19",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 55
+ },
+ {
+  "key": "economist-yougov-2026-10-19|approval|Trump job approval|Approve|All",
+  "poll_id": "economist-yougov-2026-10-19",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 41
+ },
+ {
+  "key": "economist-yougov-2026-10-19|approval|Trump job approval|Disapprove|All",
+  "poll_id": "economist-yougov-2026-10-19",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "financial-times-2026-10-16|approval|Trump job approval|Approve|All",
+  "poll_id": "financial-times-2026-10-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 37
+ },
+ {
+  "key": "financial-times-2026-10-16|approval|Trump job approval|Disapprove|All",
+  "poll_id": "financial-times-2026-10-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 58
+ },
+ {
+  "key": "reuters-ipsos-2026-10-16|approval|Trump job approval|Approve|All",
+  "poll_id": "reuters-ipsos-2026-10-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 34
+ },
+ {
+  "key": "reuters-ipsos-2026-10-16|approval|Trump job approval|Disapprove|All",
+  "poll_id": "reuters-ipsos-2026-10-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 65
+ },
+ {
+  "key": "morning-consult-2026-10-16|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-10-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 42
+ },
+ {
+  "key": "morning-consult-2026-10-16|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-10-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 56
+ },
+ {
+  "key": "echelon-insights-2026-10-15|approval|Trump job approval|Approve|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39
+ },
+ {
+  "key": "echelon-insights-2026-10-15|approval|Trump job approval|Disapprove|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "cnn-2026-10-15|approval|Trump job approval|Approve|All",
+  "poll_id": "cnn-2026-10-15",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 34
+ },
+ {
+  "key": "cnn-2026-10-15|approval|Trump job approval|Disapprove|All",
+  "poll_id": "cnn-2026-10-15",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 66
+ },
+ {
+  "key": "economist-yougov-2026-12-11|direction|Direction of the country|Right direction|All",
+  "poll_id": "economist-yougov-2026-12-11",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 26
+ },
+ {
+  "key": "economist-yougov-2026-12-11|direction|Direction of the country|Wrong track|All",
+  "poll_id": "economist-yougov-2026-12-11",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 64
+ },
+ {
+  "key": "rasmussen-reports-2026-12-06|direction|Direction of the country|Right direction|All",
+  "poll_id": "rasmussen-reports-2026-12-06",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 34
+ },
+ {
+  "key": "rasmussen-reports-2026-12-06|direction|Direction of the country|Wrong track|All",
+  "poll_id": "rasmussen-reports-2026-12-06",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "cygnal-2026-12-01|direction|Direction of the country|Right direction|All",
+  "poll_id": "cygnal-2026-12-01",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 26
+ },
+ {
+  "key": "cygnal-2026-12-01|direction|Direction of the country|Wrong track|All",
+  "poll_id": "cygnal-2026-12-01",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 66
+ },
+ {
+  "key": "rasmussen-reports-2026-11-29|direction|Direction of the country|Right direction|All",
+  "poll_id": "rasmussen-reports-2026-11-29",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 32
+ },
+ {
+  "key": "rasmussen-reports-2026-11-29|direction|Direction of the country|Wrong track|All",
+  "poll_id": "rasmussen-reports-2026-11-29",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "economist-yougov-2026-11-27|direction|Direction of the country|Right direction|All",
+  "poll_id": "economist-yougov-2026-11-27",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 27
+ },
+ {
+  "key": "economist-yougov-2026-11-27|direction|Direction of the country|Wrong track|All",
+  "poll_id": "economist-yougov-2026-11-27",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 63
+ },
+ {
+  "key": "nbc-news-decision-desk-2026-11-16|direction|Direction of the country|Right direction|All",
+  "poll_id": "nbc-news-decision-desk-2026-11-16",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 26
+ },
+ {
+  "key": "nbc-news-decision-desk-2026-11-16|direction|Direction of the country|Wrong track|All",
+  "poll_id": "nbc-news-decision-desk-2026-11-16",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 74
+ },
+ {
+  "key": "rasmussen-reports-2026-11-22|direction|Direction of the country|Right direction|All",
+  "poll_id": "rasmussen-reports-2026-11-22",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 29
+ },
+ {
+  "key": "rasmussen-reports-2026-11-22|direction|Direction of the country|Wrong track|All",
+  "poll_id": "rasmussen-reports-2026-11-22",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 62
+ },
+ {
+  "key": "hh-2026-11-20|direction|Direction of the country|Right direction|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 33
+ },
+ {
+  "key": "hh-2026-11-20|direction|Direction of the country|Wrong track|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 55
+ },
+ {
+  "key": "economist-yougov-2026-11-20|direction|Direction of the country|Right direction|All",
+  "poll_id": "economist-yougov-2026-11-20",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 25
+ },
+ {
+  "key": "economist-yougov-2026-11-20|direction|Direction of the country|Wrong track|All",
+  "poll_id": "economist-yougov-2026-11-20",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 65
+ },
+ {
+  "key": "rasmussen-reports-2026-11-15|direction|Direction of the country|Right direction|All",
+  "poll_id": "rasmussen-reports-2026-11-15",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "rasmussen-reports-2026-11-15|direction|Direction of the country|Wrong track|All",
+  "poll_id": "rasmussen-reports-2026-11-15",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "economist-yougov-2026-11-13|direction|Direction of the country|Right direction|All",
+  "poll_id": "economist-yougov-2026-11-13",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 22
+ },
+ {
+  "key": "economist-yougov-2026-11-13|direction|Direction of the country|Wrong track|All",
+  "poll_id": "economist-yougov-2026-11-13",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 68
+ },
+ {
+  "key": "yg-2026-11-09|direction|Direction of the country|Right direction|Registered voters",
+  "poll_id": "yg-2026-11-09",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "Registered voters",
+  "pct": 23
+ },
+ {
+  "key": "yg-2026-11-09|direction|Direction of the country|Wrong track|Registered voters",
+  "poll_id": "yg-2026-11-09",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "Registered voters",
+  "pct": 67
+ },
+ {
+  "key": "rasmussen-reports-2026-11-08|direction|Direction of the country|Right direction|All",
+  "poll_id": "rasmussen-reports-2026-11-08",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 31
+ },
+ {
+  "key": "rasmussen-reports-2026-11-08|direction|Direction of the country|Wrong track|All",
+  "poll_id": "rasmussen-reports-2026-11-08",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "yg-2026-11-04|direction|Direction of the country|Right direction|All",
+  "poll_id": "yg-2026-11-04",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 22
+ },
+ {
+  "key": "yg-2026-11-04|direction|Direction of the country|Wrong track|All",
+  "poll_id": "yg-2026-11-04",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 66
+ },
+ {
+  "key": "cygnal-2026-11-04|direction|Direction of the country|Right direction|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 29
+ },
+ {
+  "key": "cygnal-2026-11-04|direction|Direction of the country|Wrong track|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 63
+ },
+ {
+  "key": "rasmussen-reports-2026-11-01|direction|Direction of the country|Right direction|All",
+  "poll_id": "rasmussen-reports-2026-11-01",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 36
+ },
+ {
+  "key": "rasmussen-reports-2026-11-01|direction|Direction of the country|Wrong track|All",
+  "poll_id": "rasmussen-reports-2026-11-01",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "nbc-news-2026-10-28|direction|Direction of the country|Right direction|All",
+  "poll_id": "nbc-news-2026-10-28",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 25
+ },
+ {
+  "key": "nbc-news-2026-10-28|direction|Direction of the country|Wrong track|All",
+  "poll_id": "nbc-news-2026-10-28",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 70
+ },
+ {
+  "key": "big-data-poll-2026-10-27|direction|Direction of the country|Right direction|All",
+  "poll_id": "big-data-poll-2026-10-27",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 31
+ },
+ {
+  "key": "big-data-poll-2026-10-27|direction|Direction of the country|Wrong track|All",
+  "poll_id": "big-data-poll-2026-10-27",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "rasmussen-reports-2026-10-25|direction|Direction of the country|Right direction|All",
+  "poll_id": "rasmussen-reports-2026-10-25",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 35
+ },
+ {
+  "key": "rasmussen-reports-2026-10-25|direction|Direction of the country|Wrong track|All",
+  "poll_id": "rasmussen-reports-2026-10-25",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|direction|Direction of the country|Right direction|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 31
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|direction|Direction of the country|Wrong track|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "yg-2026-10-23|direction|Direction of the country|Right direction|Likely voters",
+  "poll_id": "yg-2026-10-23",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "Likely voters",
+  "pct": 30
+ },
+ {
+  "key": "yg-2026-10-23|direction|Direction of the country|Wrong track|Likely voters",
+  "poll_id": "yg-2026-10-23",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "Likely voters",
+  "pct": 63
+ },
+ {
+  "key": "cygnal-2026-10-23|direction|Direction of the country|Right direction|All",
+  "poll_id": "cygnal-2026-10-23",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 34
+ },
+ {
+  "key": "cygnal-2026-10-23|direction|Direction of the country|Wrong track|All",
+  "poll_id": "cygnal-2026-10-23",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 63
+ },
+ {
+  "key": "rasmussen-reports-2026-10-18|direction|Direction of the country|Right direction|All",
+  "poll_id": "rasmussen-reports-2026-10-18",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 34
+ },
+ {
+  "key": "rasmussen-reports-2026-10-18|direction|Direction of the country|Wrong track|All",
+  "poll_id": "rasmussen-reports-2026-10-18",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 61
+ },
+ {
+  "key": "economist-yougov-2026-10-19|direction|Direction of the country|Right direction|All",
+  "poll_id": "economist-yougov-2026-10-19",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Right direction",
+  "group": "All",
+  "pct": 29
+ },
+ {
+  "key": "economist-yougov-2026-10-19|direction|Direction of the country|Wrong track|All",
+  "poll_id": "economist-yougov-2026-10-19",
+  "topic": "direction",
+  "question": "Direction of the country",
+  "option": "Wrong track",
+  "group": "All",
+  "pct": 66
+ },
+ {
+  "key": "on-point-polling-2026-12-05|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "on-point-polling-2026-12-05",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 49.5
+ },
+ {
+  "key": "on-point-polling-2026-12-05|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "on-point-polling-2026-12-05",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 37.8
+ },
+ {
+  "key": "cygnal-2026-12-01|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "cygnal-2026-12-01",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 50
+ },
+ {
+  "key": "cygnal-2026-12-01|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "cygnal-2026-12-01",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "prolific-2026-11-30|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 52.1
+ },
+ {
+  "key": "prolific-2026-11-30|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 43.2
+ },
+ {
+  "key": "fabrizio-lee-associates-2026-11-11|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "fabrizio-lee-associates-2026-11-11",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 48
+ },
+ {
+  "key": "fabrizio-lee-associates-2026-11-11|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "fabrizio-lee-associates-2026-11-11",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|gop2028|2028 Republican primary (named candidates) \u2014 427 likely primary voters|Vance|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 427 likely primary voters",
+  "option": "Vance",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|gop2028|2028 Republican primary (named candidates) \u2014 427 likely primary voters|Rubio|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 427 likely primary voters",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 17
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|gop2028|2028 Republican primary (named candidates) \u2014 427 likely primary voters|Donald Trump Jr.|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 427 likely primary voters",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 14
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|gop2028|2028 Republican primary (named candidates) \u2014 427 likely primary voters|DeSantis|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 427 likely primary voters",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 7
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|gop2028|2028 Republican primary (named candidates) \u2014 427 likely primary voters|Undecided|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 427 likely primary voters",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 10
+ },
+ {
+  "key": "atlasintel-2026-10-28|gop2028|2028 Republican primary (named candidates) \u2014 likely voters|Rubio|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 likely voters",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 45.6
+ },
+ {
+  "key": "atlasintel-2026-10-28|gop2028|2028 Republican primary (named candidates) \u2014 likely voters|Vance|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 likely voters",
+  "option": "Vance",
+  "group": "All",
+  "pct": 32.9
+ },
+ {
+  "key": "atlasintel-2026-10-28|gop2028|2028 Republican primary (named candidates) \u2014 likely voters|DeSantis|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 likely voters",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 4.5
+ },
+ {
+  "key": "atlasintel-2026-10-28|gop2028|2028 Republican primary (named candidates) \u2014 likely voters|Donald Trump Jr.|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 likely voters",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 2.3
+ },
+ {
+  "key": "atlasintel-2026-10-28|gop2028|2028 Republican primary (named candidates) \u2014 likely voters|Undecided|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 likely voters",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 6.4
+ },
+ {
+  "key": "clarity-campaign-labs-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 413 likely primary voters|Vance|All",
+  "poll_id": "clarity-campaign-labs-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 413 likely primary voters",
+  "option": "Vance",
+  "group": "All",
+  "pct": 40
+ },
+ {
+  "key": "clarity-campaign-labs-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 413 likely primary voters|Rubio|All",
+  "poll_id": "clarity-campaign-labs-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 413 likely primary voters",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 17
+ },
+ {
+  "key": "clarity-campaign-labs-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 413 likely primary voters|Donald Trump Jr.|All",
+  "poll_id": "clarity-campaign-labs-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 413 likely primary voters",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 17
+ },
+ {
+  "key": "clarity-campaign-labs-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 413 likely primary voters|DeSantis|All",
+  "poll_id": "clarity-campaign-labs-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 413 likely primary voters",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 9
+ },
+ {
+  "key": "clarity-campaign-labs-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 413 likely primary voters|Undecided|All",
+  "poll_id": "clarity-campaign-labs-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 413 likely primary voters",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 8
+ },
+ {
+  "key": "echelon-insights-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 417 likely primary voters|Vance|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 417 likely primary voters",
+  "option": "Vance",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "echelon-insights-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 417 likely primary voters|Rubio|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 417 likely primary voters",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 20
+ },
+ {
+  "key": "echelon-insights-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 417 likely primary voters|DeSantis|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 417 likely primary voters",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 12
+ },
+ {
+  "key": "echelon-insights-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 417 likely primary voters|Donald Trump Jr.|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 417 likely primary voters",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 7
+ },
+ {
+  "key": "echelon-insights-2026-10-15|gop2028|2028 Republican primary (named candidates) \u2014 417 likely primary voters|Undecided|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates) \u2014 417 likely primary voters",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 10
+ },
+ {
+  "key": "yg-2026-11-09|dem2028|2028 Democratic primary (named candidates) \u2014 489 likely primary voters|Harris|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 489 likely primary voters",
+  "option": "Harris",
+  "group": "All",
+  "pct": 20
+ },
+ {
+  "key": "yg-2026-11-09|dem2028|2028 Democratic primary (named candidates) \u2014 489 likely primary voters|Ossoff|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 489 likely primary voters",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 15
+ },
+ {
+  "key": "yg-2026-11-09|dem2028|2028 Democratic primary (named candidates) \u2014 489 likely primary voters|Newsom|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 489 likely primary voters",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 13
+ },
+ {
+  "key": "yg-2026-11-09|dem2028|2028 Democratic primary (named candidates) \u2014 489 likely primary voters|Ocasio-Cortez|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 489 likely primary voters",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 12
+ },
+ {
+  "key": "yg-2026-11-09|dem2028|2028 Democratic primary (named candidates) \u2014 489 likely primary voters|Buttigieg|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 489 likely primary voters",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 10
+ },
+ {
+  "key": "yg-2026-11-09|dem2028|2028 Democratic primary (named candidates) \u2014 489 likely primary voters|Shapiro|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 489 likely primary voters",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 3
+ },
+ {
+  "key": "yg-2026-11-09|dem2028|2028 Democratic primary (named candidates) \u2014 489 likely primary voters|Pritzker|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 489 likely primary voters",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3
+ },
+ {
+  "key": "yg-2026-11-09|dem2028|2028 Democratic primary (named candidates) \u2014 489 likely primary voters|Beshear|All",
+  "poll_id": "yg-2026-11-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 489 likely primary voters",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3
+ },
+ {
+  "key": "cygnal-2026-11-04|dem2028|2028 Democratic primary (named candidates) \u2014 primary voters|Buttigieg|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 primary voters",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 19
+ },
+ {
+  "key": "cygnal-2026-11-04|dem2028|2028 Democratic primary (named candidates) \u2014 primary voters|Ocasio-Cortez|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 primary voters",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 18
+ },
+ {
+  "key": "cygnal-2026-11-04|dem2028|2028 Democratic primary (named candidates) \u2014 primary voters|Harris|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 primary voters",
+  "option": "Harris",
+  "group": "All",
+  "pct": 14
+ },
+ {
+  "key": "cygnal-2026-11-04|dem2028|2028 Democratic primary (named candidates) \u2014 primary voters|Newsom|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 primary voters",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 12
+ },
+ {
+  "key": "cygnal-2026-11-04|dem2028|2028 Democratic primary (named candidates) \u2014 primary voters|Shapiro|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 primary voters",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 6
+ },
+ {
+  "key": "cygnal-2026-11-04|dem2028|2028 Democratic primary (named candidates) \u2014 primary voters|Beshear|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 primary voters",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 4
+ },
+ {
+  "key": "cygnal-2026-11-04|dem2028|2028 Democratic primary (named candidates) \u2014 primary voters|Pritzker|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 primary voters",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3
+ },
+ {
+  "key": "cygnal-2026-11-04|dem2028|2028 Democratic primary (named candidates) \u2014 primary voters|Undecided|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 primary voters",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 21
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|dem2028|2028 Democratic primary (named candidates) \u2014 471 likely primary voters|Harris|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 471 likely primary voters",
+  "option": "Harris",
+  "group": "All",
+  "pct": 28
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|dem2028|2028 Democratic primary (named candidates) \u2014 471 likely primary voters|Newsom|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 471 likely primary voters",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 16
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|dem2028|2028 Democratic primary (named candidates) \u2014 471 likely primary voters|Ocasio-Cortez|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 471 likely primary voters",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 9
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|dem2028|2028 Democratic primary (named candidates) \u2014 471 likely primary voters|Buttigieg|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 471 likely primary voters",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 9
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|dem2028|2028 Democratic primary (named candidates) \u2014 471 likely primary voters|Ossoff|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 471 likely primary voters",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 7
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|dem2028|2028 Democratic primary (named candidates) \u2014 471 likely primary voters|Shapiro|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 471 likely primary voters",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 6
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|dem2028|2028 Democratic primary (named candidates) \u2014 471 likely primary voters|Pritzker|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 471 likely primary voters",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|dem2028|2028 Democratic primary (named candidates) \u2014 471 likely primary voters|Beshear|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 471 likely primary voters",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3
+ },
+ {
+  "key": "mclaughlin-associates-2026-10-30|dem2028|2028 Democratic primary (named candidates) \u2014 471 likely primary voters|Undecided|All",
+  "poll_id": "mclaughlin-associates-2026-10-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 471 likely primary voters",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 12
+ },
+ {
+  "key": "atlasintel-2026-10-28|dem2028|2028 Democratic primary (named candidates) \u2014 likely voters|Ossoff|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 likely voters",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 18.2
+ },
+ {
+  "key": "atlasintel-2026-10-28|dem2028|2028 Democratic primary (named candidates) \u2014 likely voters|Ocasio-Cortez|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 likely voters",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 17.6
+ },
+ {
+  "key": "atlasintel-2026-10-28|dem2028|2028 Democratic primary (named candidates) \u2014 likely voters|Buttigieg|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 likely voters",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 15.8
+ },
+ {
+  "key": "atlasintel-2026-10-28|dem2028|2028 Democratic primary (named candidates) \u2014 likely voters|Harris|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 likely voters",
+  "option": "Harris",
+  "group": "All",
+  "pct": 12.6
+ },
+ {
+  "key": "atlasintel-2026-10-28|dem2028|2028 Democratic primary (named candidates) \u2014 likely voters|Newsom|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 likely voters",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 9
+ },
+ {
+  "key": "atlasintel-2026-10-28|dem2028|2028 Democratic primary (named candidates) \u2014 likely voters|Beshear|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 likely voters",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3.9
+ },
+ {
+  "key": "atlasintel-2026-10-28|dem2028|2028 Democratic primary (named candidates) \u2014 likely voters|Shapiro|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 likely voters",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 3.4
+ },
+ {
+  "key": "atlasintel-2026-10-28|dem2028|2028 Democratic primary (named candidates) \u2014 likely voters|Pritzker|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 likely voters",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2.5
+ },
+ {
+  "key": "atlasintel-2026-10-28|dem2028|2028 Democratic primary (named candidates) \u2014 likely voters|Undecided|All",
+  "poll_id": "atlasintel-2026-10-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 likely voters",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 2.3
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|dem2028|2028 Democratic primary (named candidates) \u2014 registered voters|Harris|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 registered voters",
+  "option": "Harris",
+  "group": "All",
+  "pct": 34
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|dem2028|2028 Democratic primary (named candidates) \u2014 registered voters|Newsom|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 registered voters",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 20
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|dem2028|2028 Democratic primary (named candidates) \u2014 registered voters|Ocasio-Cortez|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 registered voters",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 11
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|dem2028|2028 Democratic primary (named candidates) \u2014 registered voters|Buttigieg|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 registered voters",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 10
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|dem2028|2028 Democratic primary (named candidates) \u2014 registered voters|Shapiro|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 registered voters",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 7
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|dem2028|2028 Democratic primary (named candidates) \u2014 registered voters|Ossoff|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 registered voters",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 6
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24|dem2028|2028 Democratic primary (named candidates) \u2014 registered voters|Pritzker|All",
+  "poll_id": "harvard-caps-harris-2026-10-24",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 registered voters",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 5
+ },
+ {
+  "key": "leger-2026-10-23|dem2028|2028 Democratic primary (named candidates) \u2014 375 adults|Harris|All",
+  "poll_id": "leger-2026-10-23",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 375 adults",
+  "option": "Harris",
+  "group": "All",
+  "pct": 22
+ },
+ {
+  "key": "leger-2026-10-23|dem2028|2028 Democratic primary (named candidates) \u2014 375 adults|Newsom|All",
+  "poll_id": "leger-2026-10-23",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 375 adults",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 11
+ },
+ {
+  "key": "leger-2026-10-23|dem2028|2028 Democratic primary (named candidates) \u2014 375 adults|Buttigieg|All",
+  "poll_id": "leger-2026-10-23",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 375 adults",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 8
+ },
+ {
+  "key": "leger-2026-10-23|dem2028|2028 Democratic primary (named candidates) \u2014 375 adults|Ocasio-Cortez|All",
+  "poll_id": "leger-2026-10-23",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 375 adults",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 7
+ },
+ {
+  "key": "leger-2026-10-23|dem2028|2028 Democratic primary (named candidates) \u2014 375 adults|Shapiro|All",
+  "poll_id": "leger-2026-10-23",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 375 adults",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 7
+ },
+ {
+  "key": "leger-2026-10-23|dem2028|2028 Democratic primary (named candidates) \u2014 375 adults|Ossoff|All",
+  "poll_id": "leger-2026-10-23",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 375 adults",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 6
+ },
+ {
+  "key": "leger-2026-10-23|dem2028|2028 Democratic primary (named candidates) \u2014 375 adults|Pritzker|All",
+  "poll_id": "leger-2026-10-23",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 375 adults",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 5
+ },
+ {
+  "key": "leger-2026-10-23|dem2028|2028 Democratic primary (named candidates) \u2014 375 adults|Beshear|All",
+  "poll_id": "leger-2026-10-23",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 375 adults",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 2
+ },
+ {
+  "key": "new-york-times-siena-2026-10-12|dem2028|2028 Democratic primary (named candidates) \u2014 1,170 registered voters|Harris|All",
+  "poll_id": "new-york-times-siena-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 1,170 registered voters",
+  "option": "Harris",
+  "group": "All",
+  "pct": 12
+ },
+ {
+  "key": "new-york-times-siena-2026-10-12|dem2028|2028 Democratic primary (named candidates) \u2014 1,170 registered voters|Newsom|All",
+  "poll_id": "new-york-times-siena-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 1,170 registered voters",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 9
+ },
+ {
+  "key": "new-york-times-siena-2026-10-12|dem2028|2028 Democratic primary (named candidates) \u2014 1,170 registered voters|Buttigieg|All",
+  "poll_id": "new-york-times-siena-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 1,170 registered voters",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 7
+ },
+ {
+  "key": "new-york-times-siena-2026-10-12|dem2028|2028 Democratic primary (named candidates) \u2014 1,170 registered voters|Ocasio-Cortez|All",
+  "poll_id": "new-york-times-siena-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 1,170 registered voters",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 6
+ },
+ {
+  "key": "new-york-times-siena-2026-10-12|dem2028|2028 Democratic primary (named candidates) \u2014 1,170 registered voters|Ossoff|All",
+  "poll_id": "new-york-times-siena-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 1,170 registered voters",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 4
+ },
+ {
+  "key": "new-york-times-siena-2026-10-12|dem2028|2028 Democratic primary (named candidates) \u2014 1,170 registered voters|Pritzker|All",
+  "poll_id": "new-york-times-siena-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 1,170 registered voters",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2
+ },
+ {
+  "key": "new-york-times-siena-2026-10-12|dem2028|2028 Democratic primary (named candidates) \u2014 1,170 registered voters|Shapiro|All",
+  "poll_id": "new-york-times-siena-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 1,170 registered voters",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 1
+ },
+ {
+  "key": "new-york-times-siena-2026-10-12|dem2028|2028 Democratic primary (named candidates) \u2014 1,170 registered voters|Beshear|All",
+  "poll_id": "new-york-times-siena-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 1,170 registered voters",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 1
+ },
+ {
+  "key": "new-york-times-siena-2026-10-12|dem2028|2028 Democratic primary (named candidates) \u2014 1,170 registered voters|Undecided|All",
+  "poll_id": "new-york-times-siena-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 1,170 registered voters",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 45
+ },
+ {
+  "key": "echelon-insights-2026-10-15|dem2028|2028 Democratic primary (named candidates) \u2014 522 likely primary voters|Harris|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 522 likely primary voters",
+  "option": "Harris",
+  "group": "All",
+  "pct": 19
+ },
+ {
+  "key": "echelon-insights-2026-10-15|dem2028|2028 Democratic primary (named candidates) \u2014 522 likely primary voters|Newsom|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 522 likely primary voters",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 14
+ },
+ {
+  "key": "echelon-insights-2026-10-15|dem2028|2028 Democratic primary (named candidates) \u2014 522 likely primary voters|Ocasio-Cortez|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 522 likely primary voters",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 13
+ },
+ {
+  "key": "echelon-insights-2026-10-15|dem2028|2028 Democratic primary (named candidates) \u2014 522 likely primary voters|Buttigieg|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 522 likely primary voters",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 13
+ },
+ {
+  "key": "echelon-insights-2026-10-15|dem2028|2028 Democratic primary (named candidates) \u2014 522 likely primary voters|Ossoff|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 522 likely primary voters",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 5
+ },
+ {
+  "key": "echelon-insights-2026-10-15|dem2028|2028 Democratic primary (named candidates) \u2014 522 likely primary voters|Shapiro|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 522 likely primary voters",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 4
+ },
+ {
+  "key": "echelon-insights-2026-10-15|dem2028|2028 Democratic primary (named candidates) \u2014 522 likely primary voters|Pritzker|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 522 likely primary voters",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2
+ },
+ {
+  "key": "echelon-insights-2026-10-15|dem2028|2028 Democratic primary (named candidates) \u2014 522 likely primary voters|Beshear|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 522 likely primary voters",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 2
+ },
+ {
+  "key": "echelon-insights-2026-10-15|dem2028|2028 Democratic primary (named candidates) \u2014 522 likely primary voters|Undecided|All",
+  "poll_id": "echelon-insights-2026-10-15",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates) \u2014 522 likely primary voters",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 7
+ },
+ {
+  "key": "echelon-insights-2026-11-12|economy|Trump on the economy|Approve|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "economy",
+  "question": "Trump on the economy",
+  "option": "Approve",
+  "group": "All",
+  "pct": 31
+ },
+ {
+  "key": "echelon-insights-2026-11-12|economy|Trump on the economy|Disapprove|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "economy",
+  "question": "Trump on the economy",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 67
+ },
+ {
+  "key": "echelon-insights-2026-11-12|immigration|Trump on immigration|Approve|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "immigration",
+  "question": "Trump on immigration",
+  "option": "Approve",
+  "group": "All",
+  "pct": 42
+ },
+ {
+  "key": "echelon-insights-2026-11-12|immigration|Trump on immigration|Disapprove|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "immigration",
+  "question": "Trump on immigration",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57
+ },
+ {
+  "key": "echelon-insights-2026-11-12|foreign|Trump on foreign policy|Approve|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "foreign",
+  "question": "Trump on foreign policy",
+  "option": "Approve",
+  "group": "All",
+  "pct": 33
+ },
+ {
+  "key": "echelon-insights-2026-11-12|foreign|Trump on foreign policy|Disapprove|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "foreign",
+  "question": "Trump on foreign policy",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 63
+ },
+ {
+  "key": "ri-2026-11-06|economy|Trump on the economy|Approve|All",
+  "poll_id": "ri-2026-11-06",
+  "topic": "economy",
+  "question": "Trump on the economy",
+  "option": "Approve",
+  "group": "All",
+  "pct": 25
+ },
+ {
+  "key": "ri-2026-11-06|economy|Trump on the economy|Disapprove|All",
+  "poll_id": "ri-2026-11-06",
+  "topic": "economy",
+  "question": "Trump on the economy",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 67
+ },
+ {
+  "key": "ri-2026-11-06|immigration|Trump on immigration|Approve|All",
+  "poll_id": "ri-2026-11-06",
+  "topic": "immigration",
+  "question": "Trump on immigration",
+  "option": "Approve",
+  "group": "All",
+  "pct": 38
+ },
+ {
+  "key": "ri-2026-11-06|immigration|Trump on immigration|Disapprove|All",
+  "poll_id": "ri-2026-11-06",
+  "topic": "immigration",
+  "question": "Trump on immigration",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 55
+ },
+ {
+  "key": "ri-2026-11-06|cost|Trump on cost of living|Approve|All",
+  "poll_id": "ri-2026-11-06",
+  "topic": "cost",
+  "question": "Trump on cost of living",
+  "option": "Approve",
+  "group": "All",
+  "pct": 21
+ },
+ {
+  "key": "ri-2026-11-06|cost|Trump on cost of living|Disapprove|All",
+  "poll_id": "ri-2026-11-06",
+  "topic": "cost",
+  "question": "Trump on cost of living",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 72
+ },
+ {
+  "key": "ri-2026-11-06|foreign|Trump on foreign policy|Approve|All",
+  "poll_id": "ri-2026-11-06",
+  "topic": "foreign",
+  "question": "Trump on foreign policy",
+  "option": "Approve",
+  "group": "All",
+  "pct": 28
+ },
+ {
+  "key": "ri-2026-11-06|foreign|Trump on foreign policy|Disapprove|All",
+  "poll_id": "ri-2026-11-06",
+  "topic": "foreign",
+  "question": "Trump on foreign policy",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 60
+ },
+ {
+  "key": "ri-2026-11-13|immigration|Trump on immigration|Approve|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "immigration",
+  "question": "Trump on immigration",
+  "option": "Approve",
+  "group": "All",
+  "pct": 37
+ },
+ {
+  "key": "ri-2026-11-13|immigration|Trump on immigration|Disapprove|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "immigration",
+  "question": "Trump on immigration",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 53
+ },
+ {
+  "key": "ri-2026-11-13|foreign|Trump on foreign policy|Approve|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "foreign",
+  "question": "Trump on foreign policy",
+  "option": "Approve",
+  "group": "All",
+  "pct": 27
+ },
+ {
+  "key": "ri-2026-11-13|foreign|Trump on foreign policy|Disapprove|All",
+  "poll_id": "ri-2026-11-13",
+  "topic": "foreign",
+  "question": "Trump on foreign policy",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 59
+ },
+ {
+  "key": "ri-2026-12-02|immigration|Trump on immigration|Approve|All",
+  "poll_id": "ri-2026-12-02",
+  "topic": "immigration",
+  "question": "Trump on immigration",
+  "option": "Approve",
+  "group": "All",
+  "pct": 37
+ },
+ {
+  "key": "ri-2026-12-02|immigration|Trump on immigration|Disapprove|All",
+  "poll_id": "ri-2026-12-02",
+  "topic": "immigration",
+  "question": "Trump on immigration",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 55
+ }
+]

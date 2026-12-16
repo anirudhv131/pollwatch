@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poll Watch</title>
+<meta name="description" content="Every current U.S. national poll, ranked by reliability, and what they add up to. Updated automatically.">
+<style>
+  :root { --bg:#fbfaf7; --panel:#fff; --fg:#1d1d1b; --muted:#6b6a65; --line:#e6e3dc; --accent:#2f5fd0; --good:#1f7a4d; --mid:#a86a00; --bad:#b3261e; --chip:#f2f0ea; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --panel:#1f1f1d; --fg:#ecebe6; --muted:#a09e96; --line:#33322f; --accent:#7ea2ff; --good:#5fcf95; --mid:#e0a743; --bad:#ff8a80; --chip:#2a2927; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .wrap { max-width:1040px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight:400; font-size:2.2rem; margin:0; }
+  .sub { color:var(--muted); margin:4px 0 6px; }
+  .status { font-size:13px; color:var(--muted); display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:18px; }
+  .dot { width:8px; height:8px; border-radius:50%; background:var(--good); display:inline-block; }
+  .tabs { display:flex; gap:4px; border-bottom:1px solid var(--line); margin-bottom:18px; flex-wrap:wrap; }
+  .tab { background:none; border:0; border-bottom:2px solid transparent; padding:8px 14px; font:inherit; color:var(--muted); cursor:pointer; }
+  .tab[aria-selected="true"] { color:var(--fg); border-color:var(--fg); font-weight:600; }
+  .bar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
+  select { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:8px; background:var(--panel); color:var(--fg); }
+  .muted { color:var(--muted); font-size:13px; }
+  .list { display:flex; flex-direction:column; gap:8px; }
+  details.poll { background:var(--panel); border:1px solid var(--line); border-radius:12px; }
+  details.poll > summary { list-style:none; cursor:pointer; padding:12px 16px; display:grid; grid-template-columns: 64px minmax(170px, 1fr) 2fr; gap:6px 16px; align-items:center; }
+  details.poll > summary::-webkit-details-marker { display:none; }
+  @media (max-width:680px) { details.poll > summary { grid-template-columns: 56px 1fr; } .chips { grid-column: 1 / -1; } }
+  .score { text-align:center; border-radius:10px; padding:4px 0; font-weight:700; font-variant-numeric: tabular-nums; }
+  .score small { display:block; font-weight:500; font-size:11px; }
+  .s-high { background: color-mix(in srgb, var(--good) 15%, transparent); color:var(--good); }
+  .s-med { background: color-mix(in srgb, var(--mid) 15%, transparent); color:var(--mid); }
+  .s-low { background: color-mix(in srgb, var(--bad) 13%, transparent); color:var(--bad); }
+  .who { font-weight:600; }
+  .chips { display:flex; flex-wrap:wrap; gap:4px 14px; font-variant-numeric: tabular-nums; font-size:14px; }
+  .body { padding:2px 16px 16px; border-top:1px solid var(--line); }
+  .body h4 { margin:14px 0 4px; font-size:14px; }
+  dl { display:grid; grid-template-columns:max-content 1fr; gap:3px 14px; margin:0; font-size:13px; }
+  dt { color:var(--muted); } dd { margin:0; }
+  .q { margin:0 0 4px; font-size:13px; }
+  .q .qn { color:var(--muted); }
+  a { color:var(--accent); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:12px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card h3 { margin:0 0 6px; font-size:16px; }
+  .badge { display:inline-block; font-size:12px; padding:1px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); margin-bottom:8px; }
+  .badge.warn { color:var(--mid); border-color:var(--mid); }
+  .row { display:grid; grid-template-columns:1fr auto; gap:2px 8px; margin:6px 0; font-variant-numeric: tabular-nums; }
+  .avg { font-family: Georgia, serif; font-size:1.35rem; }
+  .strip { grid-column:1 / -1; height:14px; position:relative; }
+  .strip svg { width:100%; height:14px; display:block; }
+  .txt { font-size:13px; margin:6px 0 0; }
+  .used summary { cursor:pointer; color:var(--muted); font-size:13px; margin-top:8px; }
+  .used ul { margin:4px 0 0; padding-left:18px; font-size:13px; }
+  .read { max-width:740px; }
+  .read h2 { font-size:18px; margin:22px 0 6px; }
+  .formula { background:var(--chip); border-radius:8px; padding:10px 12px; font-family: ui-monospace, Menlo, monospace; font-size:13px; overflow-x:auto; }
+  .tw { overflow-x:auto; margin:8px 0 18px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; font-variant-numeric: tabular-nums; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; white-space:nowrap; }
+  .num { text-align:right; }
+  .ok { color:var(--good); } .err { color:var(--bad); }
+  .news { margin-top:26px; }
+  .news h2 { font-size:17px; margin:0 0 4px; }
+  .news li { margin:4px 0; font-size:14px; }
+  .tier { font-size:12px; color:var(--muted); }
+  footer { margin-top:40px; color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Poll Watch</h1>
+  <p class="sub">Every current U.S. national poll, ranked by how reliable it is, and what they add up to.</p>
+  <div class="status" id="status"><span class="dot"></span><span>Loading…</span></div>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab" data-tab="polls" aria-selected="true">Polls</button>
+    <button class="tab" data-tab="aggregate" aria-selected="false">What they add up to</button>
+    <button class="tab" data-tab="data" aria-selected="false">Data and method</button>
+  </nav>
+
+  <section id="polls" class="panel">
+    <div class="bar">
+      <select id="sort" aria-label="Sort">
+        <option value="score">Most reliable first</option>
+        <option value="date">Newest first</option>
+      </select>
+      <select id="topic" aria-label="Topic"><option value="">All topics</option></select>
+      <span class="muted" id="count"></span>
+    </div>
+    <div class="list" id="poll-list"></div>
+    <div class="news" id="news"></div>
+  </section>
+
+  <section id="aggregate" class="panel" hidden>
+    <p class="sub">Each pollster's latest poll from the 60 days before the newest one, averaged by sample size and reliability score. Dots show each pollster; the blue line is the average.</p>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section id="data" class="panel" hidden>
+    <div class="read">
+      <h2>How polls are found</h2>
+      <p>Every 15 minutes, a script on GitHub reads public poll tables (Wikipedia, RealClearPolling, PollCheck), keeps polls from the last 120 days, and adds any it has not seen. It also collects new poll headlines from Google News, which are shown separately as unverified. A poll is never added twice: same pollster and same end date means the same poll.</p>
+      <h2>How the reliability score works (0–100)</h2>
+      <div class="formula">source checked at the pollster's own release 35 · from a poll table 20<br>
+        + method disclosed: mode 10, weighting 10, margin of error 5<br>
+        + sample size: 0 at 100 people, rising to 20 at 2,000 or more<br>
+        + population stated 5<br>
+        + freshness: 15 for today, falling to 0 at 60 days old</div>
+      <p>70 or more is High, 45–69 Medium, below 45 Low. The score measures how much we know about a poll and how fresh it is, not whether its result is right.</p>
+      <h2>How the averages work</h2>
+      <p>For each topic, each pollster's most recent poll from the 60 days before the newest poll counts once. Polls are averaged with weight = sample size (capped at 2,000) × reliability score. Only identical answers are combined. Polls "agree" when a typical pollster is within 2 points of the average, "roughly agree" within 4, and "disagree" beyond that.</p>
+      <h2>Sources checked on the last run</h2>
+    </div>
+    <div class="tw"><table><thead><tr><th>Source</th><th>Status</th><th class="num">Polls read</th><th class="num">New polls</th><th>Note</th></tr></thead><tbody id="src-rows"></tbody></table></div>
+    <div class="read"><h2>Every average</h2></div>
+    <div class="tw"><table><thead><tr><th>Topic</th><th>Answer</th><th class="num">Average</th><th class="num">Low</th><th class="num">High</th><th class="num">Typical gap ±</th><th class="num">Pollsters</th><th>Polls used</th></tr></thead><tbody id="avg-rows"></tbody></table></div>
+    <div class="read"><h2>Download the data</h2>
+      <p><a href="polls.json">polls.json</a> · <a href="results.json">results.json</a> · <a href="topics.json">topics.json</a> · <a href="news.json">news.json</a> · <a href="status.json">status.json</a></p>
+    </div>
+  </section>
+
+  <footer>Poll Watch is a student project. Numbers come from the linked sources; check them there before citing. Not affiliated with any pollster.</footer>
+</div>
+
+<script>
+(function () {
+  const $ = (s) => document.querySelector(s);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; return e; };
+  const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const d = (s) => { if (!s) return ''; const [y, m, dd] = s.split('-').map(Number); return MON[m - 1] + ' ' + dd + ', ' + y; };
+  const ds = (s) => { if (!s) return ''; const [, m, dd] = s.split('-').map(Number); return MON[m - 1] + ' ' + dd; };
+  const dates = (p) => (p.start && p.start !== p.end ? ds(p.start) + ' – ' + d(p.end) : d(p.end));
+  const fmtN = (n) => (n === null || n === undefined || n === '' ? '—' : Number(n).toLocaleString('en-US'));
+  const NS = 'Not stated in source';
+  const known = (v) => !!v && !/^not stated/i.test(String(v).trim());
+  const safeUrl = (u) => (/^https?:\/\//.test(u || '') ? u : null);
+  const link = (u, text) => { const s = safeUrl(u); if (!s) return el('span', null, text); const a = el('a', null, text); a.href = s; a.target = '_blank'; a.rel = 'noopener'; return a; };
+  const dayNum = (s) => Date.parse(s + 'T00:00:00Z') / 864e5;
+  const ORDER = ['approval','direction','economy','cost','immigration','foreign','iran','gop2028','dem2028','generic2028','other'];
+  let DB = {polls: [], results: [], topics: [], news: [], status: {}};
+
+  // ---------- reliability score ----------
+  function score(p) {
+    const parts = [];
+    const add = (label, pts) => parts.push([label, Math.round(pts * 10) / 10]);
+    add(p.tier === 'release' ? 'Checked at pollster\'s release' : 'Taken from a poll table', p.tier === 'release' ? 35 : 20);
+    add('Mode disclosed', known(p.mode) ? 10 : 0);
+    add('Weighting disclosed', known(p.weighting) ? 10 : 0);
+    add('Margin of error disclosed', known(p.moe) ? 5 : 0);
+    const n = Number(p.n) || 0;
+    add('Sample size', n > 100 ? Math.min(20, 20 * Math.log10(n / 100) / Math.log10(20)) : 0);
+    add('Population stated', known(p.population) ? 5 : 0);
+    const age = Math.max(0, (Date.now() / 864e5) - dayNum(p.end));
+    add('Freshness', Math.max(0, 15 * (1 - age / 60)));
+    const total = Math.round(parts.reduce((s, x) => s + x[1], 0));
+    return {total, parts, label: total >= 70 ? 'High' : total >= 45 ? 'Medium' : 'Low'};
+  }
+
+  // ---------- aggregation ----------
+  function aggregate() {
+    const byId = {}; DB.polls.forEach((p) => { byId[p.id] = p; });
+    const ends = DB.polls.filter((p) => p.end).map((p) => dayNum(p.end));
+    const newest = Math.max(...ends), cutoff = newest - 60;
+    const hasAll = new Set(DB.results.filter((r) => r.group === 'All').map((r) => r.poll_id + '|' + r.question));
+    const rows = DB.results.filter((r) => r.topic !== 'other' && byId[r.poll_id] && dayNum(byId[r.poll_id].end) >= cutoff &&
+      (r.group === 'All' || (['Registered voters','Likely voters'].includes(r.group) && !hasAll.has(r.poll_id + '|' + r.question))));
+    const slots = {};
+    rows.forEach((r) => {
+      const p = byId[r.poll_id], k = r.topic + '|' + r.option;
+      const s = (slots[k] = slots[k] || {topic: r.topic, option: r.option, latest: {}});
+      const prev = s.latest[p.pollster];
+      if (!prev || dayNum(byId[prev.poll_id].end) < dayNum(p.end)) s.latest[p.pollster] = r;
+    });
+    return Object.values(slots).map((s) => {
+      const used = Object.values(s.latest);
+      let ws = 0, vs = 0;
+      used.forEach((r) => { const p = byId[r.poll_id]; const w = Math.min(Number(p.n) || 800, 2000) * score(p).total / 100; ws += w; vs += w * r.pct; });
+      const vals = used.map((r) => r.pct), mean = vals.reduce((a, b) => a + b, 0) / vals.length;
+      const sd = vals.length > 1 ? Math.sqrt(vals.reduce((a, v) => a + (v - mean) ** 2, 0) / (vals.length - 1)) : 0;
+      return {topic: s.topic, option: s.option, average: vs / ws, low: Math.min(...vals), high: Math.max(...vals), sd, pollsters: used.length, used};
+    });
+  }
+
+  // ---------- render: status ----------
+  function renderStatus() {
+    const s = DB.status || {};
+    const box = $('#status'); box.replaceChildren();
+    const okSrc = (s.sources || []).filter((x) => x.ok).length, all = (s.sources || []).length;
+    box.append(el('span', 'dot'));
+    const ago = s.checked_at ? Math.round((Date.now() - Date.parse(s.checked_at)) / 60000) : null;
+    box.append(el('span', null, DB.polls.length + ' polls · checks for new polls every 15 minutes' + (ago !== null ? ' · last check ' + (ago < 1 ? 'just now' : ago + ' min ago') : '') + (all ? ' · ' + okSrc + '/' + all + ' sources reachable' : '')));
+  }
+
+  // ---------- render: polls ----------
+  function renderTopicSelect() {
+    const sel = $('#topic'), cur = sel.value;
+    const opts = [new Option('All topics', '')];
+    DB.topics.slice().sort((a, b) => a.order - b.order).forEach((t) => opts.push(new Option(t.name, t.id)));
+    opts.push(new Option('Other questions', 'other'));
+    sel.replaceChildren(...opts); sel.value = cur;
+  }
+
+  function renderPolls() {
+    const box = $('#poll-list');
+    const open = new Set(Array.from(box.querySelectorAll('details[open]')).map((x) => x.dataset.id));
+    const topic = $('#topic').value, sort = $('#sort').value;
+    const ids = topic ? new Set(DB.results.filter((r) => r.topic === topic).map((r) => r.poll_id)) : null;
+    const list = DB.polls.filter((p) => !ids || ids.has(p.id)).map((p) => ({p, s: score(p)}));
+    list.sort((a, b) => sort === 'score' ? (b.s.total - a.s.total || (a.p.end < b.p.end ? 1 : -1)) : (a.p.end < b.p.end ? 1 : -1) || b.s.total - a.s.total);
+    $('#count').textContent = list.length + ' polls. Click one for how it was done.';
+    box.replaceChildren();
+    list.forEach(({p, s}) => {
+      const rs = DB.results.filter((r) => r.poll_id === p.id);
+      const det = el('details', 'poll'); det.dataset.id = p.id; if (open.has(p.id)) det.open = true;
+      const sum = el('summary');
+      const sc = el('div', 'score ' + (s.label === 'High' ? 's-high' : s.label === 'Medium' ? 's-med' : 's-low'), String(s.total));
+      sc.append(el('small', null, s.label)); sc.title = 'Reliability score';
+      const left = el('div');
+      left.append(el('div', 'who', p.pollster), el('div', 'muted', dates(p) + ' · ' + fmtN(p.n) + ' ' + String(p.population || '').toLowerCase()));
+      left.append(el('div', 'tier', p.tier === 'release' ? 'Checked at the pollster\'s release' : 'From the ' + p.source + ' table'));
+      const chips = el('div', 'chips');
+      const all = rs.filter((r) => r.group === 'All' || r.group === 'Registered voters' || r.group === 'Likely voters')
+        .sort((a, b) => ORDER.indexOf(a.topic) - ORDER.indexOf(b.topic));
+      Array.from(new Set(all.map((r) => r.question))).slice(0, 3).forEach((q) => {
+        const c = el('span');
+        c.append(el('span', 'muted', q.replace(/ — .*/, '') + ': '));
+        all.filter((r) => r.question === q).slice(0, 2).forEach((r, i) => {
+          if (i) c.append(document.createTextNode(', '));
+          c.append(document.createTextNode(r.option + ' '), el('b', null, r.pct + '%'));
+        });
+        chips.append(c);
+      });
+      sum.append(sc, left, chips); det.append(sum);
+
+      const body = el('div', 'body');
+      body.append(el('h4', null, 'How it was done'));
+      const dl = el('dl');
+      [['Pollster', p.pollster], ['Sponsor', p.sponsor], ['Field dates', dates(p)], ['Sample', fmtN(p.n)], ['Who', p.population], ['Mode', p.mode], ['Weighted to', p.weighting], ['Margin of error', p.moe]]
+        .forEach(([k, v]) => dl.append(el('dt', null, k), el('dd', null, v || '—')));
+      body.append(dl);
+      body.append(el('h4', null, 'What it found'));
+      Array.from(new Set(rs.map((r) => r.question))).forEach((q) => {
+        const line = el('p', 'q'); line.append(el('span', 'qn', q + ': '));
+        Array.from(new Set(rs.filter((r) => r.question === q).map((r) => r.group))).forEach((g, gi) => {
+          if (gi) line.append(document.createTextNode(' · '));
+          if (g !== 'All') line.append(el('span', 'qn', g + ' '));
+          rs.filter((r) => r.question === q && r.group === g).forEach((r, i) => {
+            if (i) line.append(document.createTextNode(', '));
+            line.append(document.createTextNode(r.option + ' '), el('b', null, r.pct + '%'));
+          });
+        });
+        body.append(line);
+      });
+      body.append(el('h4', null, 'Why it scores ' + s.total));
+      body.append(el('p', 'q', s.parts.map(([k, v]) => k + ' ' + (Math.round(v * 10) / 10)).join(' · ')));
+      if (p.notes) { body.append(el('h4', null, 'Notes')); body.append(el('p', 'q', p.notes)); }
+      const src = el('p', 'q'); src.append(el('span', 'qn', 'Source: '), link(p.url, p.source)); body.append(src);
+      det.append(body); box.append(det);
+    });
+    const nb = $('#news'); nb.replaceChildren();
+    if (DB.news && DB.news.length) {
+      nb.append(el('h2', null, 'Fresh from the news (not verified yet)'));
+      nb.append(el('p', 'muted', 'Headlines from the last two days that mention a poll. These are not in the averages until the poll shows up in a checked source.'));
+      const ul = el('ul');
+      DB.news.slice(0, 25).forEach((n) => { const li = el('li'); li.append(link(n.link, n.title)); if (n.source) li.append(el('span', 'muted', ' — ' + n.source)); ul.append(li); });
+      nb.append(ul);
+    }
+  }
+
+  // ---------- render: aggregate ----------
+  function renderAggregate(A) {
+    const box = $('#cards'); box.replaceChildren();
+    const byId = {}; DB.polls.forEach((p) => { byId[p.id] = p; });
+    DB.topics.slice().sort((a, b) => a.order - b.order).forEach((t) => {
+      const rows = A.filter((a) => a.topic === t.id).sort((a, b) => b.average - a.average);
+      if (!rows.length) return;
+      const basis = rows.slice().sort((a, b) => b.pollsters - a.pollsters || b.average - a.average)[0];
+      const agree = basis.pollsters < 2 ? 'One pollster only' : basis.sd <= 2 ? 'Polls agree' : basis.sd <= 4 ? 'Polls roughly agree' : 'Polls disagree';
+      const card = el('div', 'card'); card.id = 'topic-' + t.id;
+      card.append(el('h3', null, t.name));
+      card.append(el('span', 'badge' + (agree === 'Polls disagree' || agree === 'One pollster only' ? ' warn' : ''),
+        agree + (basis.pollsters > 1 ? ' · ' + basis.pollsters + ' pollsters, typically within ±' + basis.sd.toFixed(1) : '')));
+      rows.slice(0, 5).forEach((a) => {
+        const row = el('div', 'row');
+        row.append(el('span', null, a.option));
+        const right = el('span'); right.append(el('span', 'avg', a.average.toFixed(1) + '%'));
+        if (a.pollsters > 1) right.append(el('span', 'muted', '  ' + a.low + '–' + a.high));
+        row.append(right);
+        if (a.pollsters > 1) {
+          const strip = el('div', 'strip');
+          const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+          svg.setAttribute('viewBox', '0 0 100 14'); svg.setAttribute('preserveAspectRatio', 'none');
+          const ln = (x1, x2, y1, y2, c, w) => { const l = document.createElementNS(ns, 'line'); l.setAttribute('x1', x1); l.setAttribute('x2', x2); l.setAttribute('y1', y1); l.setAttribute('y2', y2); l.setAttribute('stroke', c); l.setAttribute('stroke-width', w); l.setAttribute('vector-effect', 'non-scaling-stroke'); svg.append(l); };
+          ln(0, 100, 7, 7, 'var(--line)', 1); ln(a.low, a.high, 7, 7, 'var(--muted)', 3);
+          a.used.forEach((r) => { const c = document.createElementNS(ns, 'rect'); c.setAttribute('x', r.pct - 0.5); c.setAttribute('y', 3); c.setAttribute('width', 1); c.setAttribute('height', 8); c.setAttribute('fill', 'var(--muted)'); const tt = document.createElementNS(ns, 'title'); tt.textContent = (byId[r.poll_id] || {}).pollster + ': ' + r.pct + '%'; c.append(tt); svg.append(c); });
+          ln(a.average, a.average, 0, 14, 'var(--accent)', 2);
+          strip.append(svg); row.append(strip);
+        }
+        card.append(row);
+      });
+      [['Read', t.read], ['Need', t.needs], ['Would change', t.would_change]].forEach(([k, v]) => { if (!v) return; const p = el('p', 'txt'); p.append(el('b', null, k + ': '), document.createTextNode(v)); card.append(p); });
+      const used = el('details', 'used'); used.append(el('summary', null, 'Polls used'));
+      const ul = el('ul');
+      Array.from(new Set(rows.flatMap((a) => a.used.map((r) => r.poll_id)))).map((id) => byId[id]).filter(Boolean)
+        .sort((a, b) => (a.end < b.end ? 1 : -1)).forEach((p) => { const li = el('li'); li.append(link(p.url, p.pollster), document.createTextNode(', ' + dates(p) + ', ' + fmtN(p.n) + ' ' + String(p.population || '').toLowerCase() + ' · score ' + score(p).total)); ul.append(li); });
+      used.append(ul); card.append(used); box.append(card);
+    });
+  }
+
+  // ---------- render: data tab ----------
+  function renderData(A) {
+    const sb = $('#src-rows'); sb.replaceChildren();
+    ((DB.status || {}).sources || []).forEach((s) => {
+      const tr = el('tr');
+      tr.append(el('td', null, s.name), el('td', s.ok ? 'ok' : 'err', s.ok ? 'Reached' : 'Blocked or failed'), el('td', 'num', String(s.rows)), el('td', 'num', String(s.new_polls)), el('td', 'muted', s.error || ''));
+      sb.append(tr);
+    });
+    if (!sb.children.length) { const tr = el('tr'); const td = el('td', 'muted', 'No automatic run yet. It starts once the GitHub workflow is on.'); td.colSpan = 5; tr.append(td); sb.append(tr); }
+    const ab = $('#avg-rows'); ab.replaceChildren();
+    const tname = {}; DB.topics.forEach((t) => { tname[t.id] = t.name; });
+    A.slice().sort((a, b) => (tname[a.topic] || a.topic).localeCompare(tname[b.topic] || b.topic) || b.average - a.average).forEach((a) => {
+      const tr = el('tr');
+      tr.append(el('td', null, tname[a.topic] || a.topic), el('td', null, a.option), el('td', 'num', a.average.toFixed(1) + '%'), el('td', 'num', String(a.low)), el('td', 'num', String(a.high)), el('td', 'num', a.sd.toFixed(1)), el('td', 'num', String(a.pollsters)), el('td', 'muted', a.used.map((r) => r.poll_id).join(', ')));
+      ab.append(tr);
+    });
+  }
+
+  function renderAll() {
+    renderStatus(); renderTopicSelect(); renderPolls();
+    const A = aggregate(); renderAggregate(A); renderData(A);
+  }
+
+  // ---------- tabs ----------
+  const tabs = Array.from(document.querySelectorAll('.tab')), panels = Array.from(document.querySelectorAll('.panel'));
+  const openTab = (name) => { panels.forEach((p) => { p.hidden = p.id !== name; }); tabs.forEach((t) => t.setAttribute('aria-selected', t.dataset.tab === name ? 'true' : 'false')); };
+  tabs.forEach((t) => t.addEventListener('click', () => { openTab(t.dataset.tab); history.replaceState(null, '', '#' + t.dataset.tab); }));
+  if (['polls', 'aggregate', 'data'].includes(location.hash.slice(1))) openTab(location.hash.slice(1));
+  $('#sort').addEventListener('change', renderPolls);
+  $('#topic').addEventListener('change', renderPolls);
+
+  // ---------- load, and reload every 5 minutes ----------
+  async function load() {
+    const get = async (f, fallback) => { try { const r = await fetch(f + '?t=' + Date.now(), {cache: 'no-store'}); return r.ok ? await r.json() : fallback; } catch (e) { return fallback; } };
+    const [polls, results, topics, news, status] = await Promise.all([get('polls.json', []), get('results.json', []), get('topics.json', []), get('news.json', []), get('status.json', {})]);
+    if (polls.length) DB = {polls, results, topics, news, status};
+    renderAll();
+  }
+  load();
+  setInterval(load, 5 * 60 * 1000);
+})();
+</script>
+</body>
+</html>
