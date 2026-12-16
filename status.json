@@ -1,6 +1,63 @@
 {
- "checked_at": "2026-12-16T00:30:00Z",
- "last_new_at": "2026-12-16T00:24:00Z",
- "total_polls": 80,
- "sources": []
+ "checked_at": "2026-12-16T01:03:54Z",
+ "last_new_at": "2026-12-16T01:03:54Z",
+ "total_polls": 120,
+ "sources": [
+  {
+   "name": "Wikipedia: Trump approval",
+   "ok": true,
+   "rows": 19,
+   "new_polls": 10,
+   "new_results": 20,
+   "error": ""
+  },
+  {
+   "name": "RealClearPolling: Trump approval",
+   "ok": false,
+   "rows": 0,
+   "new_polls": 0,
+   "new_results": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.realclearpolling.com/polls/approval/donald-trump/approval-rating"
+  },
+  {
+   "name": "RealClearPolling: direction of country",
+   "ok": false,
+   "rows": 0,
+   "new_polls": 0,
+   "new_results": 0,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.realclearpolling.com/polls/state-of-the-union/direction-of-country"
+  },
+  {
+   "name": "Wikipedia: 2028 Republican primary",
+   "ok": true,
+   "rows": 18,
+   "new_polls": 6,
+   "new_results": 76,
+   "error": ""
+  },
+  {
+   "name": "Wikipedia: 2028 Democratic primary",
+   "ok": true,
+   "rows": 37,
+   "new_polls": 20,
+   "new_results": 257,
+   "error": ""
+  },
+  {
+   "name": "PollCheck: 2028 generic ballot",
+   "ok": true,
+   "rows": 4,
+   "new_polls": 4,
+   "new_results": 8,
+   "error": ""
+  },
+  {
+   "name": "Google News headlines",
+   "ok": true,
+   "rows": 54,
+   "new_polls": 0,
+   "new_results": 0,
+   "error": ""
+  }
+ ]
 }

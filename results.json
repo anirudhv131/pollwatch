@@ -3238,5 +3238,3254 @@
   "option": "Disapprove",
   "group": "All",
   "pct": 55
+ },
+ {
+  "key": "morning-consult-2026-11-16|approval|Trump job approval|Approve|All",
+  "poll_id": "morning-consult-2026-11-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40.0
+ },
+ {
+  "key": "morning-consult-2026-11-16|approval|Trump job approval|Disapprove|All",
+  "poll_id": "morning-consult-2026-11-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 57.0
+ },
+ {
+  "key": "american-research-group-2026-11-16|approval|Trump job approval|Approve|All",
+  "poll_id": "american-research-group-2026-11-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 29.0
+ },
+ {
+  "key": "american-research-group-2026-11-16|approval|Trump job approval|Disapprove|All",
+  "poll_id": "american-research-group-2026-11-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 68.0
+ },
+ {
+  "key": "rmg-research-napolitan-i-2026-11-09|approval|Trump job approval|Approve|All",
+  "poll_id": "rmg-research-napolitan-i-2026-11-09",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39.0
+ },
+ {
+  "key": "rmg-research-napolitan-i-2026-11-09|approval|Trump job approval|Disapprove|All",
+  "poll_id": "rmg-research-napolitan-i-2026-11-09",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 58.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|approval|Trump job approval|Approve|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|approval|Trump job approval|Disapprove|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 60.0
+ },
+ {
+  "key": "global-strategy-group-gb-2026-10-28|approval|Trump job approval|Approve|All",
+  "poll_id": "global-strategy-group-gb-2026-10-28",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 37.0
+ },
+ {
+  "key": "global-strategy-group-gb-2026-10-28|approval|Trump job approval|Disapprove|All",
+  "poll_id": "global-strategy-group-gb-2026-10-28",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 63.0
+ },
+ {
+  "key": "democracy-corps-yougov-b-2026-10-29|approval|Trump job approval|Approve|All",
+  "poll_id": "democracy-corps-yougov-b-2026-10-29",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 39.0
+ },
+ {
+  "key": "democracy-corps-yougov-b-2026-10-29|approval|Trump job approval|Disapprove|All",
+  "poll_id": "democracy-corps-yougov-b-2026-10-29",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 61.0
+ },
+ {
+  "key": "j-l-partners-2026-11-03|approval|Trump job approval|Approve|All",
+  "poll_id": "j-l-partners-2026-11-03",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 40.0
+ },
+ {
+  "key": "j-l-partners-2026-11-03|approval|Trump job approval|Disapprove|All",
+  "poll_id": "j-l-partners-2026-11-03",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 55.0
+ },
+ {
+  "key": "john-zogby-strategies-2026-11-01|approval|Trump job approval|Approve|All",
+  "poll_id": "john-zogby-strategies-2026-11-01",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 43.0
+ },
+ {
+  "key": "john-zogby-strategies-2026-11-01|approval|Trump job approval|Disapprove|All",
+  "poll_id": "john-zogby-strategies-2026-11-01",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 55.0
+ },
+ {
+  "key": "reuters-ipsos-2026-10-29x|approval|Trump job approval|Approve|All",
+  "poll_id": "reuters-ipsos-2026-10-29x",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 36.0
+ },
+ {
+  "key": "reuters-ipsos-2026-10-29x|approval|Trump job approval|Disapprove|All",
+  "poll_id": "reuters-ipsos-2026-10-29x",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 63.0
+ },
+ {
+  "key": "financial-times-focaldat-2026-10-30|approval|Trump job approval|Approve|All",
+  "poll_id": "financial-times-focaldat-2026-10-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 35.0
+ },
+ {
+  "key": "financial-times-focaldat-2026-10-30|approval|Trump job approval|Disapprove|All",
+  "poll_id": "financial-times-focaldat-2026-10-30",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 61.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 31.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 34.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 23.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 20.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 36.0
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 21.0
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 45.0
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "prolific-2026-11-30|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "prolific-2026-11-30|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "prolific-2026-11-30|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "prolific-2026-11-30|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 28.0
+ },
+ {
+  "key": "prolific-2026-11-30|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "prolific-2026-11-30|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 27.0
+ },
+ {
+  "key": "prolific-2026-11-30|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 13.0
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 2.1
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 15.3
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 3.5
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 3.6
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 28.1
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 25.8
+ },
+ {
+  "key": "hh-2026-11-20|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "hh-2026-11-20|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "hh-2026-11-20|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 28.0
+ },
+ {
+  "key": "hh-2026-11-20|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 17.0
+ },
+ {
+  "key": "hh-2026-11-20|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 37.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 17.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 42.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 17.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 26.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 40.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "verasight-2026-11-11|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "verasight-2026-11-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "verasight-2026-11-11|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "verasight-2026-11-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 19.0
+ },
+ {
+  "key": "verasight-2026-11-11|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "verasight-2026-11-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 33.0
+ },
+ {
+  "key": "verasight-2026-11-11|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "verasight-2026-11-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "verasight-2026-11-11|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "verasight-2026-11-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 27.0
+ },
+ {
+  "key": "verasight-2026-11-11|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "verasight-2026-11-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 24.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 36.0
+ },
+ {
+  "key": "the-rainey-center-2026-11-08|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "the-rainey-center-2026-11-08",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "rasmussen-reports-2026-11-05|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "rasmussen-reports-2026-11-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "rasmussen-reports-2026-11-05|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "rasmussen-reports-2026-11-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 13.0
+ },
+ {
+  "key": "rasmussen-reports-2026-11-05|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "rasmussen-reports-2026-11-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "rasmussen-reports-2026-11-05|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "rasmussen-reports-2026-11-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "rasmussen-reports-2026-11-05|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "rasmussen-reports-2026-11-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 27.0
+ },
+ {
+  "key": "rasmussen-reports-2026-11-05|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "rasmussen-reports-2026-11-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "rasmussen-reports-2026-11-05|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "rasmussen-reports-2026-11-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 32.0
+ },
+ {
+  "key": "rasmussen-reports-2026-11-05|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "rasmussen-reports-2026-11-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "cygnal-2026-11-04|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "cygnal-2026-11-04|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "cygnal-2026-11-04|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 34.0
+ },
+ {
+  "key": "cygnal-2026-11-04|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 31.0
+ },
+ {
+  "key": "cygnal-2026-11-04|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "cygnal-2026-11-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 21.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 16.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "echelon-insights-2026-12-10|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "echelon-insights-2026-12-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 40.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 22.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "nbc-news-surveymonkey-2026-11-16|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "nbc-news-surveymonkey-2026-11-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 0.8
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 3.4
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 8.9
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 30.8
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 5.9
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 14.3
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 10.4
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 6.2
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 8.2
+ },
+ {
+  "key": "zogby-analytics-2026-12-01|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "zogby-analytics-2026-12-01",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 10.3
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 1.9
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 1.5
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 7.1
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 19.5
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 4.3
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 11.4
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 11.1
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 12.7
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2.7
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "prolific-2026-11-30|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "prolific-2026-11-30",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 20.4
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 2.2
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 2.4
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 15.8
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 13.9
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 6.7
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 8.2
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 11.4
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 1.9
+ },
+ {
+  "key": "yale-youth-poll-2026-11-10|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "yale-youth-poll-2026-11-10",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 2.7
+ },
+ {
+  "key": "hh-2026-11-20|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "hh-2026-11-20|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "hh-2026-11-20|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 34.0
+ },
+ {
+  "key": "hh-2026-11-20|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 20.0
+ },
+ {
+  "key": "hh-2026-11-20|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "hh-2026-11-20|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "hh-2026-11-20|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "hh-2026-11-20|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "hh-2026-11-20",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 15.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 13.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "manhattan-institute-2026-11-19|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "manhattan-institute-2026-11-19",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 18.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 15.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 19.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "echelon-insights-2026-11-12|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "echelon-insights-2026-11-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 13.0
+ },
+ {
+  "key": "strength-in-numbers-vera-2026-11-11|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "strength-in-numbers-vera-2026-11-11",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "strength-in-numbers-vera-2026-11-11|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "strength-in-numbers-vera-2026-11-11",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 15.0
+ },
+ {
+  "key": "strength-in-numbers-vera-2026-11-11|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "strength-in-numbers-vera-2026-11-11",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 18.0
+ },
+ {
+  "key": "strength-in-numbers-vera-2026-11-11|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "strength-in-numbers-vera-2026-11-11",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "strength-in-numbers-vera-2026-11-11|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "strength-in-numbers-vera-2026-11-11",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 17.0
+ },
+ {
+  "key": "strength-in-numbers-vera-2026-11-11|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "strength-in-numbers-vera-2026-11-11",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "strength-in-numbers-vera-2026-11-11|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "strength-in-numbers-vera-2026-11-11",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "strength-in-numbers-vera-2026-11-11|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "strength-in-numbers-vera-2026-11-11",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "strength-in-numbers-vera-2026-11-11|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "strength-in-numbers-vera-2026-11-11",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 15.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 17.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 16.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "rainey-center-2026-11-08|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "rainey-center-2026-11-08",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 26.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 15.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "lord-ashcroft-polls-2026-10-09|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "lord-ashcroft-polls-2026-10-09",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 16.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24x|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "harvard-caps-harris-2026-10-24x",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24x|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "harvard-caps-harris-2026-10-24x",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24x|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "harvard-caps-harris-2026-10-24x",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 34.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24x|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "harvard-caps-harris-2026-10-24x",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 20.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24x|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "harvard-caps-harris-2026-10-24x",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24x|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "harvard-caps-harris-2026-10-24x",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24x|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "harvard-caps-harris-2026-10-24x",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-10-24x|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "harvard-caps-harris-2026-10-24x",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "new-york-times-siena-col-2026-10-12|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "new-york-times-siena-col-2026-10-12",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 40.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 29.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "the-center-square-noble--2026-10-05|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "the-center-square-noble--2026-10-05",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 30.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 15.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 38.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 17.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 29.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 15.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 24.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "big-data-poll-2026-09-13|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3.5
+ },
+ {
+  "key": "big-data-poll-2026-09-13|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 10.3
+ },
+ {
+  "key": "big-data-poll-2026-09-13|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 26.7
+ },
+ {
+  "key": "big-data-poll-2026-09-13|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 5.4
+ },
+ {
+  "key": "big-data-poll-2026-09-13|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 16.1
+ },
+ {
+  "key": "big-data-poll-2026-09-13|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 10.3
+ },
+ {
+  "key": "big-data-poll-2026-09-13|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 6.4
+ },
+ {
+  "key": "big-data-poll-2026-09-13|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 5.5
+ },
+ {
+  "key": "big-data-poll-2026-09-13|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 10.6
+ },
+ {
+  "key": "veteran-action-the-hones-2026-09-07|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "veteran-action-the-hones-2026-09-07",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 13.0
+ },
+ {
+  "key": "veteran-action-the-hones-2026-09-07|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "veteran-action-the-hones-2026-09-07",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 32.0
+ },
+ {
+  "key": "veteran-action-the-hones-2026-09-07|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "veteran-action-the-hones-2026-09-07",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 21.0
+ },
+ {
+  "key": "veteran-action-the-hones-2026-09-07|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "veteran-action-the-hones-2026-09-07",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "veteran-action-the-hones-2026-09-07|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "veteran-action-the-hones-2026-09-07",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "veteran-action-the-hones-2026-09-07|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "veteran-action-the-hones-2026-09-07",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "veteran-action-the-hones-2026-09-07|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "veteran-action-the-hones-2026-09-07",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "liberal-currents-center--2026-09-03|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "liberal-currents-center--2026-09-03",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "liberal-currents-center--2026-09-03|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "liberal-currents-center--2026-09-03",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 13.0
+ },
+ {
+  "key": "liberal-currents-center--2026-09-03|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "liberal-currents-center--2026-09-03",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 25.0
+ },
+ {
+  "key": "liberal-currents-center--2026-09-03|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "liberal-currents-center--2026-09-03",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "liberal-currents-center--2026-09-03|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "liberal-currents-center--2026-09-03",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 15.0
+ },
+ {
+  "key": "liberal-currents-center--2026-09-03|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "liberal-currents-center--2026-09-03",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "liberal-currents-center--2026-09-03|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "liberal-currents-center--2026-09-03",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "liberal-currents-center--2026-09-03|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "liberal-currents-center--2026-09-03",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "liberal-currents-center--2026-09-03|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "liberal-currents-center--2026-09-03",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "focaldata-financial-time-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "focaldata-financial-time-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "focaldata-financial-time-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 29.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "focaldata-financial-time-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "focaldata-financial-time-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "focaldata-financial-time-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "focaldata-financial-time-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "focaldata-financial-time-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "focaldata-financial-time-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "bgsu-yougov-2026-08-25|dem2028|2028 Democratic primary (named candidates)|Beshear|All",
+  "poll_id": "bgsu-yougov-2026-08-25",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Beshear",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "bgsu-yougov-2026-08-25|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "bgsu-yougov-2026-08-25",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "bgsu-yougov-2026-08-25|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "bgsu-yougov-2026-08-25",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 16.0
+ },
+ {
+  "key": "bgsu-yougov-2026-08-25|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "bgsu-yougov-2026-08-25",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 17.0
+ },
+ {
+  "key": "bgsu-yougov-2026-08-25|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "bgsu-yougov-2026-08-25",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "bgsu-yougov-2026-08-25|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "bgsu-yougov-2026-08-25",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "bgsu-yougov-2026-08-25|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "bgsu-yougov-2026-08-25",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "bgsu-yougov-2026-08-25|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "bgsu-yougov-2026-08-25",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "bgsu-yougov-2026-08-25|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "bgsu-yougov-2026-08-25",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "harvard-caps-harris-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "harvard-caps-harris-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 42.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "harvard-caps-harris-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 18.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "harvard-caps-harris-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "harvard-caps-harris-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "harvard-caps-harris-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "harvard-caps-harris-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "morning-consult-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "morning-consult-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "morning-consult-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "morning-consult-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 24.0
+ },
+ {
+  "key": "morning-consult-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "morning-consult-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "morning-consult-2026-08-28|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "morning-consult-2026-08-28",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "quantus-insights-2026-08-26|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 25.7
+ },
+ {
+  "key": "quantus-insights-2026-08-26|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 8.1
+ },
+ {
+  "key": "quantus-insights-2026-08-26|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 7.1
+ },
+ {
+  "key": "quantus-insights-2026-08-26|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 15.3
+ },
+ {
+  "key": "quantus-insights-2026-08-26|dem2028|2028 Democratic primary (named candidates)|Ossoff|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ossoff",
+  "group": "All",
+  "pct": 21.3
+ },
+ {
+  "key": "quantus-insights-2026-08-26|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 19.4
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|dem2028|2028 Democratic primary (named candidates)|Booker|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Booker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|dem2028|2028 Democratic primary (named candidates)|Buttigieg|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Buttigieg",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|dem2028|2028 Democratic primary (named candidates)|Harris|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Harris",
+  "group": "All",
+  "pct": 29.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|dem2028|2028 Democratic primary (named candidates)|Kelly|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Kelly",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|dem2028|2028 Democratic primary (named candidates)|Newsom|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Newsom",
+  "group": "All",
+  "pct": 16.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|dem2028|2028 Democratic primary (named candidates)|Ocasio-Cortez|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Ocasio-Cortez",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|dem2028|2028 Democratic primary (named candidates)|Pritzker|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Pritzker",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|dem2028|2028 Democratic primary (named candidates)|Shapiro|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Shapiro",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|dem2028|2028 Democratic primary (named candidates)|Undecided|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "dem2028",
+  "question": "2028 Democratic primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "on-point-pollingdec-5-20-2026-12-05|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "on-point-pollingdec-5-20-2026-12-05",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 49.5
+ },
+ {
+  "key": "on-point-pollingdec-5-20-2026-12-05|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "on-point-pollingdec-5-20-2026-12-05",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 37.8
+ },
+ {
+  "key": "cygnaldec-1-3-2026-1-500-2026-12-01|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "cygnaldec-1-3-2026-1-500-2026-12-01",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 50.0
+ },
+ {
+  "key": "cygnaldec-1-3-2026-1-500-2026-12-01|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "cygnaldec-1-3-2026-1-500-2026-12-01",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 38.0
+ },
+ {
+  "key": "prolificnov-30-dec-1-202-2026-11-30|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "prolificnov-30-dec-1-202-2026-11-30",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 52.1
+ },
+ {
+  "key": "prolificnov-30-dec-1-202-2026-11-30|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "prolificnov-30-dec-1-202-2026-11-30",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 43.2
+ },
+ {
+  "key": "fabrizio-lee-associatesn-2026-11-11|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "fabrizio-lee-associatesn-2026-11-11",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 48.0
+ },
+ {
+  "key": "fabrizio-lee-associatesn-2026-11-11|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "fabrizio-lee-associatesn-2026-11-11",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 38.0
  }
 ]
