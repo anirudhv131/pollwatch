@@ -6487,5 +6487,788 @@
   "option": "Republican",
   "group": "All",
   "pct": 38.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-12-04|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "clarity-campaign-labs-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-12-04|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "clarity-campaign-labs-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-12-04|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "clarity-campaign-labs-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-12-04|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "clarity-campaign-labs-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 17.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-12-04|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "clarity-campaign-labs-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 21.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-12-04|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "clarity-campaign-labs-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 31.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-12-04|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "clarity-campaign-labs-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 27.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 22.0
+ },
+ {
+  "key": "the-washington-post-ipso-2026-12-04|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "the-washington-post-ipso-2026-12-04",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 31.0
+ },
+ {
+  "key": "noble-predictive-insight-2026-10-05|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "noble-predictive-insight-2026-10-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "noble-predictive-insight-2026-10-05|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "noble-predictive-insight-2026-10-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "noble-predictive-insight-2026-10-05|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "noble-predictive-insight-2026-10-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "noble-predictive-insight-2026-10-05|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "noble-predictive-insight-2026-10-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 18.0
+ },
+ {
+  "key": "noble-predictive-insight-2026-10-05|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "noble-predictive-insight-2026-10-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 44.0
+ },
+ {
+  "key": "noble-predictive-insight-2026-10-05|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "noble-predictive-insight-2026-10-05",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 24.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 38.0
+ },
+ {
+  "key": "focaldata-financial-time-2026-10-02|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "focaldata-financial-time-2026-10-02",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 17.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 24.0
+ },
+ {
+  "key": "harvard-caps-harris-2026-09-26|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "harvard-caps-harris-2026-09-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 39.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 15.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 14.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 35.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-09-16|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "mclaughlin-associates-2026-09-16",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 20.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 38.0
+ },
+ {
+  "key": "echelon-insights-2026-09-17|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "echelon-insights-2026-09-17",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-09-11|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "clarity-campaign-labs-2026-09-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-09-11|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "clarity-campaign-labs-2026-09-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-09-11|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "clarity-campaign-labs-2026-09-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-09-11|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "clarity-campaign-labs-2026-09-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 16.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-09-11|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "clarity-campaign-labs-2026-09-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-09-11|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "clarity-campaign-labs-2026-09-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 35.0
+ },
+ {
+  "key": "clarity-campaign-labs-2026-09-11|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "clarity-campaign-labs-2026-09-11",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 13.0
+ },
+ {
+  "key": "big-data-poll-2026-09-13|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "big-data-poll-2026-09-13|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "big-data-poll-2026-09-13|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "big-data-poll-2026-09-13|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "big-data-poll-2026-09-13|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 16.0
+ },
+ {
+  "key": "big-data-poll-2026-09-13|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 38.0
+ },
+ {
+  "key": "big-data-poll-2026-09-13|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "big-data-poll-2026-09-13",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 11.0
+ },
+ {
+  "key": "focaldata-2026-08-28|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "focaldata-2026-08-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "focaldata-2026-08-28|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "focaldata-2026-08-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "focaldata-2026-08-28|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "focaldata-2026-08-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 4.0
+ },
+ {
+  "key": "focaldata-2026-08-28|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "focaldata-2026-08-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 21.0
+ },
+ {
+  "key": "focaldata-2026-08-28|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "focaldata-2026-08-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "focaldata-2026-08-28|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "focaldata-2026-08-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 43.0
+ },
+ {
+  "key": "focaldata-2026-08-28|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "focaldata-2026-08-28",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "bowling-green-state-univ-2026-08-25|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "bowling-green-state-univ-2026-08-25",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 3.0
+ },
+ {
+  "key": "bowling-green-state-univ-2026-08-25|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "bowling-green-state-univ-2026-08-25",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 7.0
+ },
+ {
+  "key": "bowling-green-state-univ-2026-08-25|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "bowling-green-state-univ-2026-08-25",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 1.0
+ },
+ {
+  "key": "bowling-green-state-univ-2026-08-25|gop2028|2028 Republican primary (named candidates)|Kennedy|All",
+  "poll_id": "bowling-green-state-univ-2026-08-25",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Kennedy",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "bowling-green-state-univ-2026-08-25|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "bowling-green-state-univ-2026-08-25",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 21.0
+ },
+ {
+  "key": "bowling-green-state-univ-2026-08-25|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "bowling-green-state-univ-2026-08-25",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 8.0
+ },
+ {
+  "key": "bowling-green-state-univ-2026-08-25|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "bowling-green-state-univ-2026-08-25",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 44.0
+ },
+ {
+  "key": "quantus-insights-2026-08-26|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "quantus-insights-2026-08-26|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 29.0
+ },
+ {
+  "key": "quantus-insights-2026-08-26|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "quantus-insights-2026-08-26|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 41.0
+ },
+ {
+  "key": "quantus-insights-2026-08-26|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "quantus-insights-2026-08-26",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 10.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|gop2028|2028 Republican primary (named candidates)|Cruz|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Cruz",
+  "group": "All",
+  "pct": 2.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|gop2028|2028 Republican primary (named candidates)|DeSantis|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "DeSantis",
+  "group": "All",
+  "pct": 6.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|gop2028|2028 Republican primary (named candidates)|Haley|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Haley",
+  "group": "All",
+  "pct": 5.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|gop2028|2028 Republican primary (named candidates)|Rubio|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Rubio",
+  "group": "All",
+  "pct": 12.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|gop2028|2028 Republican primary (named candidates)|Donald Trump Jr.|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Donald Trump Jr.",
+  "group": "All",
+  "pct": 19.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|gop2028|2028 Republican primary (named candidates)|Vance|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Vance",
+  "group": "All",
+  "pct": 32.0
+ },
+ {
+  "key": "mclaughlin-associates-2026-08-18|gop2028|2028 Republican primary (named candidates)|Undecided|All",
+  "poll_id": "mclaughlin-associates-2026-08-18",
+  "topic": "gop2028",
+  "question": "2028 Republican primary (named candidates)",
+  "option": "Undecided",
+  "group": "All",
+  "pct": 9.0
+ },
+ {
+  "key": "clarity-campaign-labsdec-2026-12-04|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "clarity-campaign-labsdec-2026-12-04",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 49.0
+ },
+ {
+  "key": "clarity-campaign-labsdec-2026-12-04|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "clarity-campaign-labsdec-2026-12-04",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 44.0
  }
 ]

@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-16T12:21:14Z",
- "last_new_at": "2026-12-16T01:03:54Z",
- "total_polls": 120,
+ "checked_at": "2026-12-16T21:17:49Z",
+ "last_new_at": "2026-12-16T21:17:49Z",
+ "total_polls": 126,
  "sources": [
   {
    "name": "Wikipedia: Trump approval",
@@ -30,9 +30,9 @@
   {
    "name": "Wikipedia: 2028 Republican primary",
    "ok": true,
-   "rows": 18,
-   "new_polls": 0,
-   "new_results": 0,
+   "rows": 33,
+   "new_polls": 5,
+   "new_results": 85,
    "error": ""
   },
   {
@@ -46,9 +46,9 @@
   {
    "name": "PollCheck: 2028 generic ballot",
    "ok": true,
-   "rows": 4,
-   "new_polls": 0,
-   "new_results": 0,
+   "rows": 5,
+   "new_polls": 1,
+   "new_results": 2,
    "error": ""
   },
   {
