@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T01:03:54Z",
+ "checked_at": "2026-12-16T12:21:14Z",
  "last_new_at": "2026-12-16T01:03:54Z",
  "total_polls": 120,
  "sources": [
@@ -7,8 +7,8 @@
    "name": "Wikipedia: Trump approval",
    "ok": true,
    "rows": 19,
-   "new_polls": 10,
-   "new_results": 20,
+   "new_polls": 0,
+   "new_results": 0,
    "error": ""
   },
   {
@@ -31,30 +31,30 @@
    "name": "Wikipedia: 2028 Republican primary",
    "ok": true,
    "rows": 18,
-   "new_polls": 6,
-   "new_results": 76,
+   "new_polls": 0,
+   "new_results": 0,
    "error": ""
   },
   {
    "name": "Wikipedia: 2028 Democratic primary",
    "ok": true,
    "rows": 37,
-   "new_polls": 20,
-   "new_results": 257,
+   "new_polls": 0,
+   "new_results": 0,
    "error": ""
   },
   {
    "name": "PollCheck: 2028 generic ballot",
    "ok": true,
    "rows": 4,
-   "new_polls": 4,
-   "new_results": 8,
+   "new_polls": 0,
+   "new_results": 0,
    "error": ""
   },
   {
    "name": "Google News headlines",
    "ok": true,
-   "rows": 54,
+   "rows": 60,
    "new_polls": 0,
    "new_results": 0,
    "error": ""
