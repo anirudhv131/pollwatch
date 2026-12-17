@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T21:17:49Z",
+ "checked_at": "2026-12-17T01:52:11Z",
  "last_new_at": "2026-12-16T21:17:49Z",
  "total_polls": 126,
  "sources": [
@@ -31,8 +31,8 @@
    "name": "Wikipedia: 2028 Republican primary",
    "ok": true,
    "rows": 33,
-   "new_polls": 5,
-   "new_results": 85,
+   "new_polls": 0,
+   "new_results": 0,
    "error": ""
   },
   {
@@ -47,8 +47,8 @@
    "name": "PollCheck: 2028 generic ballot",
    "ok": true,
    "rows": 5,
-   "new_polls": 1,
-   "new_results": 2,
+   "new_polls": 0,
+   "new_results": 0,
    "error": ""
   },
   {
