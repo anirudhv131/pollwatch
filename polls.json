@@ -2060,5 +2060,22 @@
   "url": "https://x.com/PollTracker2024/status/2133296871342813348",
   "tier": "table",
   "added": "2026-12-16T21:17:47Z"
+ },
+ {
+  "id": "on-point-pollingdec-20-2-2026-12-20",
+  "pollster": "On Point PollingDec 20, 2026 \u00b7 1,005 LV \u00b7 Poll",
+  "sponsor": "Not stated in source",
+  "start": "2026-12-20",
+  "end": "2026-12-20",
+  "n": 1005,
+  "population": "Likely voters",
+  "mode": "Not stated in source",
+  "weighting": "Not stated in source",
+  "moe": "D+9.7",
+  "notes": "Added automatically from the PollCheck table; see the pollster's release for full methods.",
+  "source": "PollCheck",
+  "url": "https://onpointpolitics.substack.com/p/new-poll-trump-underwater-democrats",
+  "tier": "table",
+  "added": "2026-12-21T23:35:06Z"
  }
 ]

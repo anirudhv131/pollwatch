@@ -1,7 +1,7 @@
 {
- "checked_at": "2026-12-21T17:13:00Z",
- "last_new_at": "2026-12-16T21:17:49Z",
- "total_polls": 126,
+ "checked_at": "2026-12-21T23:35:08Z",
+ "last_new_at": "2026-12-21T23:35:08Z",
+ "total_polls": 127,
  "sources": [
   {
    "name": "Wikipedia: Trump approval",
@@ -46,15 +46,15 @@
   {
    "name": "PollCheck: 2028 generic ballot",
    "ok": true,
-   "rows": 5,
-   "new_polls": 0,
-   "new_results": 0,
+   "rows": 6,
+   "new_polls": 1,
+   "new_results": 2,
    "error": ""
   },
   {
    "name": "Google News headlines",
    "ok": true,
-   "rows": 32,
+   "rows": 40,
    "new_polls": 0,
    "new_results": 0,
    "error": ""

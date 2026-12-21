@@ -7270,5 +7270,23 @@
   "option": "Republican",
   "group": "All",
   "pct": 44.0
+ },
+ {
+  "key": "on-point-pollingdec-20-2-2026-12-20|generic2028|2028 generic presidential ballot|Democrat|All",
+  "poll_id": "on-point-pollingdec-20-2-2026-12-20",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Democrat",
+  "group": "All",
+  "pct": 47.8
+ },
+ {
+  "key": "on-point-pollingdec-20-2-2026-12-20|generic2028|2028 generic presidential ballot|Republican|All",
+  "poll_id": "on-point-pollingdec-20-2-2026-12-20",
+  "topic": "generic2028",
+  "question": "2028 generic presidential ballot",
+  "option": "Republican",
+  "group": "All",
+  "pct": 38.1
  }
 ]
