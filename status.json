@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-21T23:35:08Z",
+ "checked_at": "2026-12-22T04:14:08Z",
  "last_new_at": "2026-12-21T23:35:08Z",
  "total_polls": 127,
  "sources": [
@@ -47,14 +47,14 @@
    "name": "PollCheck: 2028 generic ballot",
    "ok": true,
    "rows": 6,
-   "new_polls": 1,
-   "new_results": 2,
+   "new_polls": 0,
+   "new_results": 0,
    "error": ""
   },
   {
    "name": "Google News headlines",
    "ok": true,
-   "rows": 40,
+   "rows": 42,
    "new_polls": 0,
    "new_results": 0,
    "error": ""
