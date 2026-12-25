@@ -1,14 +1,14 @@
 {
- "checked_at": "2026-12-24T21:34:17Z",
- "last_new_at": "2026-12-21T23:35:08Z",
- "total_polls": 127,
+ "checked_at": "2026-12-25T01:49:59Z",
+ "last_new_at": "2026-12-25T01:49:59Z",
+ "total_polls": 130,
  "sources": [
   {
    "name": "Wikipedia: Trump approval",
    "ok": true,
-   "rows": 19,
-   "new_polls": 0,
-   "new_results": 0,
+   "rows": 7,
+   "new_polls": 3,
+   "new_results": 6,
    "error": ""
   },
   {

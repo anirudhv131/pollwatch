@@ -7288,5 +7288,59 @@
   "option": "Republican",
   "group": "All",
   "pct": 38.1
+ },
+ {
+  "key": "american-research-group-2026-12-16|approval|Trump job approval|Approve|All",
+  "poll_id": "american-research-group-2026-12-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 28.0
+ },
+ {
+  "key": "american-research-group-2026-12-16|approval|Trump job approval|Disapprove|All",
+  "poll_id": "american-research-group-2026-12-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 69.0
+ },
+ {
+  "key": "marquette-law-school-2026-12-02|approval|Trump job approval|Approve|All",
+  "poll_id": "marquette-law-school-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 32.0
+ },
+ {
+  "key": "marquette-law-school-2026-12-02|approval|Trump job approval|Disapprove|All",
+  "poll_id": "marquette-law-school-2026-12-02",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 68.0
+ },
+ {
+  "key": "nbc-surveymonkey-2026-11-16|approval|Trump job approval|Approve|All",
+  "poll_id": "nbc-surveymonkey-2026-11-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Approve",
+  "group": "All",
+  "pct": 36.0
+ },
+ {
+  "key": "nbc-surveymonkey-2026-11-16|approval|Trump job approval|Disapprove|All",
+  "poll_id": "nbc-surveymonkey-2026-11-16",
+  "topic": "approval",
+  "question": "Trump job approval",
+  "option": "Disapprove",
+  "group": "All",
+  "pct": 64.0
  }
 ]
