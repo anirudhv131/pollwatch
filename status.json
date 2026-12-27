@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T22:34:51Z",
+ "checked_at": "2026-12-27T01:55:23Z",
  "last_new_at": "2026-12-25T01:49:59Z",
  "total_polls": 130,
  "sources": [
@@ -30,7 +30,7 @@
   {
    "name": "Wikipedia: 2028 Republican primary",
    "ok": true,
-   "rows": 32,
+   "rows": 31,
    "new_polls": 0,
    "new_results": 0,
    "error": ""
@@ -38,7 +38,7 @@
   {
    "name": "Wikipedia: 2028 Democratic primary",
    "ok": true,
-   "rows": 36,
+   "rows": 35,
    "new_polls": 0,
    "new_results": 0,
    "error": ""
@@ -54,7 +54,7 @@
   {
    "name": "Google News headlines",
    "ok": true,
-   "rows": 17,
+   "rows": 15,
    "new_polls": 0,
    "new_results": 0,
    "error": ""
