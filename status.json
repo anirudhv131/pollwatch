@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T23:25:24Z",
+ "checked_at": "2026-12-28T03:02:20Z",
  "last_new_at": "2026-12-25T01:49:59Z",
  "total_polls": 130,
  "sources": [
@@ -54,7 +54,7 @@
   {
    "name": "Google News headlines",
    "ok": true,
-   "rows": 27,
+   "rows": 25,
    "new_polls": 0,
    "new_results": 0,
    "error": ""
