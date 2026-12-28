@@ -2128,5 +2128,22 @@
   "url": "https://s3.documentcloud.org/documents/28983944/nbc-news-decision-desk-poll-december-2026-topline-final.pdf",
   "tier": "table",
   "added": "2026-12-25T01:49:56Z"
+ },
+ {
+  "id": "high-point-universitydec-2026-12-09",
+  "pollster": "High Point UniversityDec 9-18, 2026 \u00b7 794 RV \u00b7 Poll",
+  "sponsor": "Not stated in source",
+  "start": "2026-12-09",
+  "end": "2026-12-18",
+  "n": 794,
+  "population": "Registered voters",
+  "mode": "Not stated in source",
+  "weighting": "Not stated in source",
+  "moe": "D+7",
+  "notes": "Added automatically from the PollCheck table; see the pollster's release for full methods.",
+  "source": "PollCheck",
+  "url": "https://www.highpoint.edu/src/wp-content/uploads/sites/87/2026/12/130memoP.pdf",
+  "tier": "table",
+  "added": "2026-12-28T21:37:49Z"
  }
 ]
