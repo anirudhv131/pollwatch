@@ -2145,5 +2145,22 @@
   "url": "https://www.highpoint.edu/src/wp-content/uploads/sites/87/2026/12/130memoP.pdf",
   "tier": "table",
   "added": "2026-12-28T21:37:49Z"
+ },
+ {
+  "id": "wall-street-journal-j-l--2026-12-18",
+  "pollster": "Wall Street Journal/J.L. Partners",
+  "sponsor": "Not stated in source",
+  "start": "2026-12-18",
+  "end": "2026-12-21",
+  "n": 502,
+  "population": "Likely voters",
+  "mode": "Not stated in source",
+  "weighting": "Not stated in source",
+  "moe": "Not stated in source",
+  "notes": "Added automatically from the Wikipedia table; see the pollster's release for full methods.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nationwide_opinion_polling_for_the_2028_Republican_Party_presidential_primaries",
+  "tier": "table",
+  "added": "2026-12-29T04:00:12Z"
  }
 ]
