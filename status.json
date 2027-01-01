@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T22:39:34Z",
+ "checked_at": "2027-01-01T03:14:55Z",
  "last_new_at": "2026-12-29T04:00:14Z",
  "total_polls": 132,
  "sources": [
@@ -30,7 +30,7 @@
   {
    "name": "Wikipedia: 2028 Republican primary",
    "ok": true,
-   "rows": 32,
+   "rows": 31,
    "new_polls": 0,
    "new_results": 0,
    "error": ""
@@ -38,7 +38,7 @@
   {
    "name": "Wikipedia: 2028 Democratic primary",
    "ok": true,
-   "rows": 33,
+   "rows": 32,
    "new_polls": 0,
    "new_results": 0,
    "error": ""
